@@ -2,7 +2,7 @@
 
 Chassis controller (ECU) board of the [KPI Rover](https://kpi-rover.github.io/) on the STM32F407VGT6,
 version 2.0. The board description for users is on the website:
-[Chassis Controller](https://kpi-rover.github.io/en/docs/platform/ecu/overview).
+[Chassis Controller](https://kpi-rover.github.io/en/docs/platform/ecu).
 
 ## Documents
 
