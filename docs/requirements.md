@@ -1,17 +1,18 @@
 # KPI Rover Chassis Controller (ECU) Requirements
 
-Requirements for board version 2.0 on the STM32F407VGT6 microcontroller. The first version, an
+Requirements for board version 2.1 on the STM32F407VGT6 microcontroller. The first version, an
 expansion board for the STM32F407G-DISC1 development board, is in the `disco-main` branch.
 
 A few requirements were changed during the board design; these changes are marked
-**Implementation 2.0** in the text. The microcontroller pin and PCA9685 channel assignment is in
+**Implementation 2.0** or **Implementation 2.1** in the text. The microcontroller pin assignment is in
 [pinout.md](pinout.md).
 
 ## General requirements
 
 #### REQ.1 Power
 
-1. The controller must be powered by an external source with a voltage of 6 V to 30 V.
+1. The controller must be powered by an external source with a voltage of 6 V to 18 V
+   (2S to 4S lithium battery).
 2. The controller must have reverse polarity protection.
 3. Screw terminals must be used for power connections.
 
@@ -23,15 +24,15 @@ Implementation: `MCU`: `POWER_SUPPLY_ADC`.
 
 #### REQ.5 Motor control
 
-The controller must have 4 groups of output signals for motor control.
+The controller must drive 4 DC motors directly, in both directions, with PWM up to 20 kHz. The motor
+drivers are on the board and powered from the battery. The microcontroller must measure the current of
+each motor.
 Connector type: `JST PH`. Pinout:
 
-1. `PWM` — PWM up to 20 kHz, 5 V logic level.
-2. `Forward` (F) — direction control output, 5 V logic level.
-3. `Reverse` (R) — direction control output, 5 V logic level.
-4. `GND`.
+1. Motor output `A`.
+2. Motor output `B`.
 
-Implementation: `PCA9685PW`.
+Implementation: `DRV8251A`; `MCU`: `MOTORx_IN1`, `MOTORx_IN2`, `IPROPIx`. The current limit is about 1.9 A.
 
 #### REQ.6 Encoders
 
@@ -56,9 +57,7 @@ Connector type: `JST PH`. Pinout:
 3. `Y` — yellow.
 4. `G` — green.
 
-Implementation: `PCA9685PW`.
-
-**Implementation 2.0:** the current is limited to 10 mA, the most a PCA9685PW output allows.
+Implementation: `MCU`: `LED_RED`, `LED_YELLOW`, `LED_GREEN`.
 
 #### REQ.8 Ultrasonic sensors
 
@@ -98,14 +97,15 @@ Implementation: `MCU`: `EXT_I2C_SCL`, `EXT_I2C_SDA`.
 
 #### REQ.11 Servos
 
-The controller must have 6 servo connectors.
-Connector type: `JST PH`. Pinout:
+The controller must have 6 servo connectors for small servos.
+Connector type: 2.54 mm pin header. Pinout:
 
-1. `+5V`.
-2. `PWM`.
-3. `GND`.
+1. `GND`.
+2. `+5V`.
+3. `PWM`.
 
-Implementation: all `PWM` signals are connected to the `PCA9685PW`.
+Implementation: `MCU`: `SERVOx_PWM`, open drain with a pull-up to 5 V. All servos share a 3 A resettable
+fuse.
 
 #### REQ.12 Servo power switching
 
@@ -131,7 +131,7 @@ Implementation: `MCU`: `CAN1_TX`, `CAN1_RX`.
 
 The controller must have an onboard buzzer controlled by the microcontroller.
 
-Implementation: `PCA9685PW`.
+Implementation: `MCU`: `BUZZER_OUT`.
 
 #### REQ.17 Onboard status LEDs
 
@@ -142,9 +142,9 @@ Implementation: `MCU`: `STATUS_LED_x`.
 
 #### REQ.18 IMU
 
-The controller must have an onboard `MPU-6050` (IMU) connected to the microcontroller.
+The controller must have an onboard `ICM-42670-P` (IMU) connected to the microcontroller.
 
-Implementation: `MCU`: `IMU_I2C_SCL`, `IMU_I2C_SDA`.
+Implementation: `MCU`: `IMU_I2C_SCL`, `IMU_I2C_SDA`, `IMU_INT1`.
 
 #### REQ.19 DIP switch
 
@@ -176,8 +176,7 @@ Connector type: `JST PH`. Pinout:
 1. `+5V`.
 2. `GND`.
 
-**Implementation 2.0:** a screw terminal J3 is used instead of JST PH, because this output can carry
-a high current.
+**Implementation 2.1:** a 2 A resettable fuse protects this output.
 
 #### REQ.23 +3.3 V power output
 
@@ -208,7 +207,7 @@ The board must have 4 holes of 3.2 mm diameter in the corners for mounting to th
 All SMD components must be on the bottom side, except:
 
 - SMD connectors;
-- the 4 status LEDs;
+- the 4 status LEDs and the power LED;
 - the buzzer, if it is SMD.
 
 All connectors must be on the top side.
@@ -221,7 +220,7 @@ The board must be designed in [KiCad EDA](https://www.kicad.org/).
 
 The schematic must be a multi-page KiCad document with A3 pages.
 
-**Implementation 2.0:** the schematic is a single A3 sheet.
+**Implementation 2.1:** the schematic is a single A2 sheet.
 
 #### REQ.206 Component ordering
 

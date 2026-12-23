@@ -1,0 +1,26 @@
+# Changelog
+
+## 2.1 — not released
+
+Not built or tested yet.
+
+- Four DRV8251A motor drivers on the board, powered from the battery, with a current limit of about 1.9 A
+  and current measurement. Motors connect directly to 2-pin JST PH connectors.
+- Motor PWM comes from STM32 timers and can run at 20 kHz. Servos, external LEDs and the buzzer are also
+  driven by the STM32. Both PCA9685 chips are removed.
+- ICM-42670-P replaces the MPU-6050, which is no longer produced. The firmware needs a new driver.
+- Input voltage is 6–18 V (2S–4S battery), with reverse polarity and surge protection.
+- Fixed: the tab of the 3.3 V regulator U2 was connected to GND instead of 3.3 V.
+- Servo connectors are 2.54 mm pin headers in the order GND, +5 V, PWM.
+- The 5 V output J3 is JST PH instead of a screw terminal, with a 2 A resettable fuse.
+- All SMD parts are on the bottom side, except the LEDs at the board edge.
+- The KiCad project moved to `kicad/`.
+
+## 2.0 — 2026-04-06
+
+First version on the STM32F407VGT6. The tag `v2.0` and the Gerber files in it do not contain the servo
+power fix made later the same day (commit `ee1c14d`).
+
+## 1.0 — 2026-01-18
+
+Expansion board for the STM32F407G-DISC1, branch `disco-main`.
