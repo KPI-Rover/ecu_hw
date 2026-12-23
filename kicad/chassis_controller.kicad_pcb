@@ -7,6 +7,11 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "KPI Rover chassis controller (ECU)")
+		(date "2026-12-23")
+		(rev "${BOARD_VERSION}")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(2 "B.Cu" signal)
@@ -54958,7 +54963,7 @@
 			)
 		)
 	)
-	(gr_text "ECU  Version 2.1"
+	(gr_text "ECU  Version ${BOARD_VERSION}"
 		(at 182.1 79.3 0)
 		(layer "F.SilkS")
 		(uuid "33f1258b-0b6a-430e-ba87-67c200908ea1")

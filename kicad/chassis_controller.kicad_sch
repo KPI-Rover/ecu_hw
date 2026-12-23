@@ -6,8 +6,8 @@
 	(paper "A2")
 	(title_block
 		(title "KPI Rover chassis controller (ECU)")
-		(date "2026-12-22")
-		(rev "2.1")
+		(date "2026-12-23")
+		(rev "${BOARD_VERSION}")
 		(comment 1 "Input 6-18 V (2S-4S). Motor drivers on board. Servo outputs: open drain only.")
 	)
 	(lib_symbols
