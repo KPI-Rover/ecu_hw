@@ -206,8 +206,36 @@
 	(pad "9" smd rect
 		(at 0 0)
 		(size 3.2 2.5)
-		(layers "F.Cu" "F.Mask" "F.Paste")
+		(layers "F.Cu" "F.Mask")
 		(uuid "3eee7cc8-7d98-4156-9c5e-34f71117081a")
+	)
+	(pad "" smd roundrect
+		(at -0.8 -0.625)
+		(size 1.29 1.01)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "1d34a712-3a5e-4f71-9c17-e3055bdfd595")
+	)
+	(pad "" smd roundrect
+		(at -0.8 0.625)
+		(size 1.29 1.01)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "9d2d3eb7-d17b-40e6-b1a3-9087248f87fb")
+	)
+	(pad "" smd roundrect
+		(at 0.8 -0.625)
+		(size 1.29 1.01)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "26abe493-b70e-45cc-9a0f-6cf811033894")
+	)
+	(pad "" smd roundrect
+		(at 0.8 0.625)
+		(size 1.29 1.01)
+		(layers "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "37e08a50-1acb-4b89-b307-ebc01149c8e4")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/external_components/AP64500SP-13/AP64500SP-13.3dshapes/SO-8_L4.9-W3.9-H1.5-LS5.9-P1.27.step"

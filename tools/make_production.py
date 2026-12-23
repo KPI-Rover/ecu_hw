@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
 """Check the board and make all files for ordering and for a GitHub release.
 
-    tools/make_production.py             release files, needs a clean git tree
-    tools/make_production.py --draft     same from uncommitted files
-    tools/make_production.py --stock 5   also check LCSC stock for 5 boards
+    tools/make_production.py              release files, needs a clean git tree
+    tools/make_production.py --draft      same from uncommitted files
+    tools/make_production.py --stock      also check LCSC stock
+    tools/make_production.py --boards 2   parts list and stock for 2 boards, not 5
 
 The result is in production/. The board version comes from the BOARD_VERSION
 text variable of the KiCad project (File > Board Setup > Text Variables).
@@ -37,6 +38,8 @@ NAME = "ecu_hw"
 FACTORY_SIDE = "bottom"
 GERBER_LAYERS = ("F.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,"
                  "F.Mask,B.Mask,Edge.Cuts")
+# Spare parts for soldering by hand: small parts get lost, ICs are counted exactly.
+SPARES = ((r"^(R|C|LED|L)_\d{4}_", 10), (r"^(SOT-23|D_|Fuse_|CRYSTAL)", 2))
 STOCK_URL = "https://jlcsearch.tscircuit.com/api/search?limit=5&q="
 
 
@@ -118,12 +121,22 @@ def jlc_angle(part, rules):
     return angle % 360
 
 
-def group(parts):
+def group(parts, by_value=True):
     rows = {}
     for p in parts:
-        rows.setdefault((p["lcsc"], p["value"], p["footprint"]), []).append(p["ref"])
-    return [(value, ",".join(refs), footprint, lcsc, len(refs))
-            for (lcsc, value, footprint), refs in rows.items()]
+        key = (p["lcsc"], p["footprint"], p["value"] if by_value else "")
+        rows.setdefault(key, []).append(p)
+    return [(ps[0]["value"], ",".join(p["ref"] for p in ps), footprint, lcsc, len(ps))
+            for (lcsc, footprint, _), ps in rows.items()]
+
+
+def shopping_list(parts, boards):
+    """One row for each LCSC number, with the quantity to buy."""
+    rows = []
+    for value, refs, footprint, lcsc, n in group(parts, by_value=False):
+        spare = next((s for pattern, s in SPARES if re.search(pattern, footprint)), 0)
+        rows.append((lcsc, n * boards + spare, value, refs, footprint, n))
+    return rows
 
 
 def write_csv(path, header, rows):
@@ -172,11 +185,18 @@ order/     files for JLCPCB
            {base}-gerber.zip  board
            {base}-bom.csv     parts the factory places
            {base}-cpl.csv     their positions
-hand-soldering.csv            parts to solder yourself
+hand-soldering.csv            parts the factory does not place
+all-parts.csv                 all parts to buy at LCSC, with spares, if you solder
+                              the whole board yourself; quantities for {boards} boards
 schematic.pdf, board-top.png, board-bottom.png, board.step
 source/    the repository at this version, open source/kicad in KiCad 10
 
-Order at JLCPCB: 2 layers, 1.6 mm, PCB Assembly, Standard type (U7 needs it),
+Soldering yourself: order the boards and a stencil for the bottom side from the
+gerber zip. Solder the bottom side with paste on a hot plate or in an oven: U1 and
+U9-U12 have a pad under the case. Then solder the LEDs on the top side and the
+through-hole parts with an iron.
+
+Assembly at JLCPCB: 2 layers, 1.6 mm, PCB Assembly, Standard type (U7 needs it),
 assembly side Bottom. The factory places {factory} parts, {hand} are left for you.
 Before paying, check these parts in the placement preview against
 board-bottom.png, pin 1 and the direction of diodes: {polar}.
@@ -187,8 +207,12 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__,
                                  formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--draft", action="store_true", help="allow uncommitted changes")
-    ap.add_argument("--stock", type=int, metavar="BOARDS", help="check LCSC stock")
+    ap.add_argument("--stock", action="store_true", help="check LCSC stock")
+    ap.add_argument("--boards", type=int, default=5, metavar="N",
+                    help="number of boards for the parts list and the stock check")
     args = ap.parse_args()
+    if args.boards < 1:
+        ap.error("--boards must be 1 or more")
 
     version = json.loads(PROJECT.read_text())["text_variables"]["BOARD_VERSION"]
     if not args.draft:
@@ -233,9 +257,13 @@ def main():
                     f"{jlc_angle(p, rules):g}") for p in factory])
         write_csv(top / "hand-soldering.csv",
                   ("Value", "Designator", "Footprint", "LCSC Part", "Quantity"), group(hand))
+        write_csv(top / "all-parts.csv",
+                  ("LCSC Part", "Quantity", "Value", "Designator", "Footprint", "Per board"),
+                  shopping_list(parts, args.boards))
         polar = ", ".join(p["ref"] for p in factory if re.match(r"[DQUX]\d", p["ref"]))
         (top / "README.txt").write_text(ORDER.format(
-            version=version, base=base, factory=len(factory), hand=len(hand), polar=polar))
+            version=version, base=base, factory=len(factory), hand=len(hand), polar=polar,
+            boards=args.boards))
 
         source = top / "source"
         source.mkdir()
@@ -256,7 +284,7 @@ def main():
           f"{FACTORY_SIDE} side; {len(hand)} parts are soldered by hand.")
     print("Check in the JLCPCB preview:", polar)
     if args.stock:
-        check_stock(parts, args.stock)
+        check_stock(parts, args.boards)
     print(f"Done: {OUT / base}.zip")
 
 

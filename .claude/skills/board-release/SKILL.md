@@ -23,12 +23,12 @@ part is to check what a script cannot, and to ask before anything leaves this co
 
 Ask how many boards to order if you do not know, then run:
 
-    tools/make_production.py --stock <boards>
+    tools/make_production.py --stock --boards <boards>
 
 For a trial from uncommitted files add `--draft`. Do not order from draft files.
 
-- If ERC or DRC stops the script, fix the cause on the board. Do not add types to `ALLOWED_DRC` or
-  lower the severity in KiCad just to get through.
+- If ERC or DRC stops the script, fix the cause on the board, warnings too. Do not lower the severity in
+  KiCad or add exclusions just to get through.
 - For each part with low stock, propose a replacement with the same value, package and rating. Prefer
   JLCPCB Basic, then Preferred parts. Change it in the schematic and on the board together.
 
@@ -39,7 +39,15 @@ For a trial from uncommitted files add `--draft`. Do not order from draft files.
 - New package in the BOM: add its angle to `tools/jlc_rotation.csv`. Rows marked `not verified` have not
   been confirmed in the JLCPCB preview yet.
 
-## 4. JLCPCB
+## 4. Ordering
+
+Ask whether the factory places the SMD parts or the user solders the whole board.
+
+**Soldering by hand.** Board 2.0 was made this way. The user orders the boards and a stencil for the bottom
+side from the gerber zip, and the parts from `all-parts.csv` at LCSC. The quantities include spares; LCSC
+sells small parts in packs, so its cart rounds them up. LCSC and JLCPCB have separate stock.
+
+**Factory assembly at JLCPCB.**
 
 The user uploads the files from `production/ecu_hw-v<version>/order` and pays; do not order, log in or
 accept terms for them. Give them this list:

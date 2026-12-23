@@ -7872,7 +7872,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C492402"
+		(property "LCSC Part" "C2937625"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -13981,7 +13981,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C492402"
+		(property "LCSC Part" "C2937625"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14222,7 +14222,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C492402"
+		(property "LCSC Part" "C2937625"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -14848,7 +14848,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C492402"
+		(property "LCSC Part" "C2937625"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -16093,7 +16093,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C492402"
+		(property "LCSC Part" "C2937625"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -20685,7 +20685,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C492402"
+		(property "LCSC Part" "C2937625"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
@@ -52407,9 +52407,37 @@
 		(pad "9" smd rect
 			(at 0 0 270)
 			(size 3.2 2.5)
-			(layers "B.Cu" "B.Mask" "B.Paste")
+			(layers "B.Cu" "B.Mask")
 			(net "GND")
 			(uuid "09cd8da5-53be-4789-a7b3-4cc29972dd97")
+		)
+		(pad "" smd roundrect
+			(at -0.8 -0.625 270)
+			(size 1.29 1.01)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "2ec3caf6-5321-4389-bfce-2865dba496a2")
+		)
+		(pad "" smd roundrect
+			(at -0.8 0.625 270)
+			(size 1.29 1.01)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "b8fdcb4a-7ef8-4651-8c2e-2c65a9ae0102")
+		)
+		(pad "" smd roundrect
+			(at 0.8 -0.625 270)
+			(size 1.29 1.01)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "4b9d2d28-1360-4d14-8891-fc54aaa93228")
+		)
+		(pad "" smd roundrect
+			(at 0.8 0.625 270)
+			(size 1.29 1.01)
+			(layers "B.Paste")
+			(roundrect_rratio 0.25)
+			(uuid "65293e7c-3126-4a12-8fa3-e0b95352cd95")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/external_components/AP64500SP-13/AP64500SP-13.3dshapes/SO-8_L4.9-W3.9-H1.5-LS5.9-P1.27.step"

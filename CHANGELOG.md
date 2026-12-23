@@ -14,6 +14,7 @@ Not built or tested yet.
 - Servo connectors are 2.54 mm pin headers in the order GND, +5 V, PWM.
 - The 5 V output J3 is JST PH instead of a screw terminal, with a 2 A resettable fuse.
 - All SMD parts are on the bottom side, except the LEDs at the board edge.
+- The solder paste opening under U1 is split into four, so a board can be made by hand with a stencil.
 - The KiCad project moved to `kicad/`.
 
 ## 2.0 — 2026-04-06

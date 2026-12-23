@@ -10,7 +10,7 @@ Version 2.1 has not been built or tested yet.
 
 Every [release](https://github.com/KPI-Rover/ecu_hw/releases) has one archive, `ecu_hw-vX.Y.zip`, with
 everything: the KiCad project, files for ordering at JLCPCB, the schematic in PDF, a 3D model and the
-list of parts to solder by hand.
+list of parts.
 
 ## Folders
 
@@ -27,9 +27,11 @@ Changes between versions are in [CHANGELOG.md](CHANGELOG.md).
 
 1. Set `BOARD_VERSION` in KiCad (Board Setup, Text Variables). The board, the schematic and the file
    names take the version from there. Describe the changes in `CHANGELOG.md` and commit.
-2. Run `tools/make_production.py --stock 5`. It stops if ERC or DRC finds a problem, and checks LCSC
+2. Run `tools/make_production.py --stock`. It stops if ERC or DRC finds a problem, and checks LCSC
    stock for 5 boards. The files appear in `production/`, which is not stored in git.
 3. Upload the files from `production/ecu_hw-vX.Y/order` to JLCPCB and check the placement preview.
+   To solder the board yourself, order only the boards and a stencil for the bottom side, and buy the parts
+   from `all-parts.csv` at LCSC.
 4. Publish a GitHub release with the tag `vX.Y` and attach the archive from `production/`.
 
 In Claude Code, `/board-release` does these steps and asks before it publishes anything.
