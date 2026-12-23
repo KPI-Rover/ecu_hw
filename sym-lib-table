@@ -11,4 +11,6 @@
   (lib (name "PCA9685PW")(type "KiCad")(uri "${KIPRJMOD}/external_components/PCA9685PW/PCA9685PW.kicad_sym")(options "")(descr ""))
   (lib (name "DSHP04TSGER")(type "KiCad")(uri "${KIPRJMOD}/external_components/DSHP04TSGER/DSHP04TSGER.kicad_sym")(options "")(descr ""))
   (lib (name "X32258MOB4SI")(type "KiCad")(uri "${KIPRJMOD}/external_components/X32258MOB4SI/X32258MOB4SI.kicad_sym")(options "")(descr ""))
+  (lib (name "DRV8251ADDAR")(type "KiCad")(uri "${KIPRJMOD}/external_components/DRV8251ADDAR/DRV8251ADDAR.kicad_sym")(options "")(descr ""))
+  (lib (name "ICM-42670-P")(type "KiCad")(uri "${KIPRJMOD}/external_components/ICM-42670-P/ICM-42670-P.kicad_sym")(options "")(descr ""))
 )

@@ -13,4 +13,6 @@
   (lib (name "PCA9685PW")(type "KiCad")(uri "${KIPRJMOD}/external_components/PCA9685PW/PCA9685PW.pretty")(options "")(descr ""))
   (lib (name "DSHP04TSGER")(type "KiCad")(uri "${KIPRJMOD}/external_components/DSHP04TSGER/DSHP04TSGER.pretty")(options "")(descr ""))
   (lib (name "X32258MOB4SI")(type "KiCad")(uri "${KIPRJMOD}/external_components/X32258MOB4SI/X32258MOB4SI.pretty")(options "")(descr ""))
+  (lib (name "PZ254V-11-03P")(type "KiCad")(uri "${KIPRJMOD}/external_components/PZ254V-11-03P/PZ254V-11-03P.pretty")(options "")(descr ""))
+  (lib (name "ICM-42670-P")(type "KiCad")(uri "${KIPRJMOD}/external_components/ICM-42670-P/ICM-42670-P.pretty")(options "")(descr ""))
 )
