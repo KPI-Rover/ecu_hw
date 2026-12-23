@@ -113,10 +113,13 @@ def natural(ref):
 
 
 def jlc_angle(part, rules):
-    """JLCPCB draws some packages at another angle and mirrors the bottom side."""
+    """JLCPCB draws some packages at another angle and mirrors the bottom side.
+
+    A rule matches the LCSC part number or the footprint name; the first match counts.
+    """
     angle = 180 - part["angle"] if part["side"] == "bottom" else part["angle"]
     for r in rules:
-        if re.search(r["footprint"], part["footprint"]):
+        if any(re.search(r["match"], part[k]) for k in ("lcsc", "footprint")):
             return (angle + float(r["rotation"])) % 360
     return angle % 360
 

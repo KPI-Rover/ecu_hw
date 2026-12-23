@@ -36,8 +36,9 @@ For a trial from uncommitted files add `--draft`. Do not order from draft files.
 
 - Open `board-top.png` and `board-bottom.png`: version text, logo, connectors on top, no missing part.
 - Compare the number of factory and hand-soldered parts with the previous version and explain a difference.
-- New package in the BOM: add its angle to `tools/jlc_rotation.csv`. Rows marked `not verified` have not
-  been confirmed in the JLCPCB preview yet.
+- New package in the BOM: add its angle to `tools/jlc_rotation.csv` with the note `not verified` until it has
+  been checked in the JLCPCB preview. JLCPCB may draw one part differently from others in the same package;
+  then add a row with its LCSC number above the package row.
 
 ## 4. Ordering
 

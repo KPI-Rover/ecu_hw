@@ -1,7 +1,8 @@
-footprint,rotation,note
-^SOT-223,180,KiCad JLCPCB plugins
-^SOT-23,180,KiCad JLCPCB plugins
-^HSOP-8,270,same drawing as SOIC-8 in the plugins
-^TO-252,0,not verified
-^LGA-14,0,not verified
-^D_,0,not verified: cathode side
+match,rotation,note
+^C2687121$,270,D10: JLCPCB draws this SOT-23 a quarter turn from the others
+^SOT-223,180,checked in the JLCPCB preview
+^SOT-23,180,checked in the JLCPCB preview
+^HSOP-8,0,checked in the JLCPCB preview
+^TO-252,180,checked in the JLCPCB preview
+^LGA-14,0,checked in the JLCPCB preview
+^D_,0,checked in the JLCPCB preview: cathode side
