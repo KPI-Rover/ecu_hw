@@ -37,8 +37,6 @@ NAME = "ecu_hw"
 FACTORY_SIDE = "bottom"
 GERBER_LAYERS = ("F.Cu,B.Cu,F.Paste,B.Paste,F.Silkscreen,B.Silkscreen,"
                  "F.Mask,B.Mask,Edge.Cuts")
-# Outlines printed over each other or cut by the solder mask do no harm.
-ALLOWED_DRC = {"silk_overlap", "silk_over_copper"}
 STOCK_URL = "https://jlcsearch.tscircuit.com/api/search?limit=5&q="
 
 
@@ -61,7 +59,7 @@ def check_git(version):
 
 
 def check_rules(tmp):
-    """ERC must be clean; DRC may only have the harmless silkscreen warnings."""
+    """ERC and DRC must have no findings, warnings included."""
     erc, drc = tmp / "erc.json", tmp / "drc.json"
     with ThreadPoolExecutor() as pool:
         list(pool.map(lambda c: run(*c), [
@@ -70,15 +68,12 @@ def check_rules(tmp):
              "--format", "json", "-o", drc, PCB)]))
     found = [v for s in json.loads(erc.read_text())["sheets"] for v in s["violations"]]
     d = json.loads(drc.read_text())
-    found += [v for v in d["violations"]
-              if v["severity"] == "error" or v["type"] not in ALLOWED_DRC]
-    found += d["unconnected_items"] + d["schematic_parity"]
+    found += d["violations"] + d["unconnected_items"] + d["schematic_parity"]
     if found:
         lines = [f"  {v['severity']}: {v['description']}: "
                  + "; ".join(i["description"] for i in v["items"]) for v in found[:30]]
         sys.exit(f"ERC and DRC found {len(found)} problems:\n" + "\n".join(lines))
-    harmless = len(d["violations"])
-    print(f"ERC: clean. DRC: clean, {harmless} harmless silkscreen warnings.")
+    print("ERC: clean. DRC: clean.")
 
 
 def read_parts():
