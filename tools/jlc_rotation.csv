@@ -1,0 +1,7 @@
+footprint,rotation,note
+^SOT-223,180,KiCad JLCPCB plugins
+^SOT-23,180,KiCad JLCPCB plugins
+^HSOP-8,270,same drawing as SOIC-8 in the plugins
+^TO-252,0,not verified
+^LGA-14,0,not verified
+^D_,0,not verified: cathode side
