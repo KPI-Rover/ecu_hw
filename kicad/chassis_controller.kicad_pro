@@ -585,6 +585,14 @@
       },
       {
         "netclass": "Power",
+        "pattern": "/SERVO_FUSED"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "/SERVO6_5V"
+      },
+      {
+        "netclass": "Power",
         "pattern": "/U2_VIN"
       },
       {

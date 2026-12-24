@@ -12,6 +12,7 @@ Not built or tested yet.
 - Input voltage is 6–18 V (2S–4S battery), with reverse polarity and surge protection.
 - Fixed: the tab of the 3.3 V regulator U2 was connected to GND instead of 3.3 V.
 - Servo connectors are 2.54 mm pin headers in the order GND, +5 V, PWM.
+- Current measurement for all servos together and for servo 6 (gripper) separately.
 - The 5 V output J3 is JST PH instead of a screw terminal, with a 2 A resettable fuse.
 - All SMD parts are on the bottom side, except the LEDs at the board edge.
 - The solder paste opening under U1 is split into four, so a board can be made by hand with a stencil.

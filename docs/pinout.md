@@ -25,6 +25,8 @@ configuration is in [mcu_pinout.ioc](mcu_pinout.ioc). Connector pinouts are in
 | Motor 4 (J17) | TIM2 CH3, CH4 | PA2 — IN1, PA3 — IN2 |
 | Motor current 1–4 | ADC, channels 4, 14, 15, 8 | PA4, PC4, PC5, PB0 |
 | Servo 1–6 (J18, J19, J20, J22, J23, J24) | GPIO, open drain only | PD0, PD1, PD2, PD3, PD4, PD7 |
+| Current of all servos | ADC, channel 9 | PB1 |
+| Current of servo 6 (J24, gripper) | ADC, channel 5 | PA5 |
 | External LEDs (J2) | GPIO, high = on | PE2 — red, PE3 — yellow, PE4 — green |
 | Buzzer | GPIO, high = on | PE7 |
 | Supply voltage | ADC, channel 11 | PC1 |

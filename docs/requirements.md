@@ -107,6 +107,18 @@ Connector type: 2.54 mm pin header. Pinout:
 Implementation: `MCU`: `SERVOx_PWM`, open drain with a pull-up to 5 V. All servos share a 3 A resettable
 fuse.
 
+The microcontroller must measure the total current of all servos and, separately, the current of servo 6.
+Connect the gripper to servo 6.
+
+Implementation: `INA180A1`; `MCU`: `SERVO_I`, `SERVO6_I`.
+
+| Signal | Shunt | Scale | Range |
+| --- | --- | --- | --- |
+| `SERVO_I`, all servos | R92, 20 mΩ | 0.4 V/A | about 8 A |
+| `SERVO6_I`, servo 6 | R93, 100 mΩ | 2 V/A | about 1.6 A |
+
+Both signals have a 72 Hz low-pass filter. The total includes the current of servo 6.
+
 #### REQ.12 Servo power switching
 
 The microcontroller must switch the power of all servos on and off.
