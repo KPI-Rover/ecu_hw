@@ -1,0 +1,4 @@
+TYPE-C-31-M-12.step is copied unchanged from the RoyalBlue54L Feather project,
+which is one of the KiCad 10 demos (demos/royalblue54L_feather).
+Project page: https://www.crowdsupply.com/lords-boards/royalblue54l-feather
+Licence: CERN-OHL-P v2, see LICENSE.txt.
