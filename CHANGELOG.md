@@ -13,6 +13,13 @@ Not built or tested yet.
 - Fixed: the tab of the 3.3 V regulator U2 was connected to GND instead of 3.3 V.
 - Servo connectors are 2.54 mm pin headers in the order GND, +5 V, PWM.
 - Current measurement for all servos together and for servo 6 (gripper) separately.
+- USB-C connector with a CH340N for a serial port and for loading firmware. The board is not powered from
+  USB.
+- RESET and BOOT buttons. PB2 (BOOT1) is connected to GND.
+- Expansion socket J28 with six free microcontroller pins, 3.3 V and 5 V.
+- Two GND loops for oscilloscope probes.
+- 0 Ω links for the first power-up: only R47 before the 3.3 V regulator and the new R96 after it. R46, R48,
+  R49 and R51 are removed.
 - The 5 V output J3 is JST PH instead of a screw terminal, with a 2 A resettable fuse.
 - All SMD parts are on the bottom side, except the LEDs at the board edge.
 - The solder paste opening under U1 is split into four, so a board can be made by hand with a stencil.

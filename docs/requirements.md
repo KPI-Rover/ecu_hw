@@ -180,6 +180,8 @@ Connector type: `JST PH`. Pinout:
 5. `NRST`.
 6. `SWO`.
 
+**Implementation 2.1:** the firmware can also be loaded over USB, see REQ.24.
+
 #### REQ.22 +5 V power output
 
 The controller must have a connector to power external devices from +5 V.
@@ -197,6 +199,37 @@ Connector type: `JST PH`. Pinout:
 
 1. `+3.3V`.
 2. `GND`.
+
+#### REQ.24 USB serial port
+
+The controller must have a USB-C connector for a serial connection to a computer and for loading
+firmware through the bootloader of the microcontroller.
+
+Implementation: `CH340N`, `USBLC6-2SC6`; `MCU`: `USART1_TX`, `USART1_RX`. The board is not powered from
+USB. The connector is SMD and is on the bottom side.
+
+#### REQ.25 Expansion socket
+
+The controller must have a female socket with free microcontroller pins, `+3.3V`, `+5V` and `GND`, with the
+pin names on the board.
+Connector type: 2.54 mm female header, 2×5. Pinout: [pinout.md](pinout.md#expansion-socket-j28).
+
+#### REQ.26 Buttons
+
+The controller must have a RESET button and a BOOT button.
+
+#### REQ.27 First power-up
+
+It must be possible to power the 5 V regulator, the 3.3 V regulator and the microcontroller one after
+another.
+
+Implementation: 0 Ω links `R47` (input of the 3.3 V regulator) and `R96` (output of the 3.3 V regulator). The order
+is in [first_power_up.md](first_power_up.md).
+
+#### REQ.28 Ground loops
+
+The controller must have two GND loops for oscilloscope probes: one near the power supply and one near
+the motor drivers.
 
 ## Mechanical requirements
 
@@ -222,7 +255,11 @@ All SMD components must be on the bottom side, except:
 - the 4 status LEDs and the power LED;
 - the buzzer, if it is SMD.
 
+The buttons, the expansion socket and the GND loops are through-hole parts on the top side.
+
 All connectors must be on the top side.
+
+**Implementation 2.1:** the USB-C connector is on the bottom side, at the board edge.
 
 #### REQ.204 Design tool
 

@@ -17,7 +17,7 @@ list of parts.
 | Folder | Contents |
 | --- | --- |
 | [kicad](kicad) | KiCad 10 project, open `chassis_controller.kicad_pro` |
-| [docs](docs) | [Requirements](docs/requirements.md), [pinout](docs/pinout.md), [STM32CubeMX pin file](docs/mcu_pinout.ioc) |
+| [docs](docs) | [Requirements](docs/requirements.md), [pinout](docs/pinout.md), [STM32CubeMX pin file](docs/mcu_pinout.ioc), [first power-up and USB](docs/first_power_up.md) |
 | [bringup](bringup) | Test firmware for checking a board |
 | [tools](tools) | Script that makes the files for ordering and for a release |
 

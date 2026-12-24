@@ -10,4 +10,5 @@
   (lib (name "X32258MOB4SI")(type "KiCad")(uri "${KIPRJMOD}/external_components/X32258MOB4SI/X32258MOB4SI.pretty")(options "")(descr ""))
   (lib (name "PZ254V-11-03P")(type "KiCad")(uri "${KIPRJMOD}/external_components/PZ254V-11-03P/PZ254V-11-03P.pretty")(options "")(descr ""))
   (lib (name "ICM-42670-P")(type "KiCad")(uri "${KIPRJMOD}/external_components/ICM-42670-P/ICM-42670-P.pretty")(options "")(descr ""))
+  (lib (name "TYPE-C-31-M-12")(type "KiCad")(uri "${KIPRJMOD}/external_components/TYPE-C-31-M-12/TYPE-C-31-M-12.pretty")(options "")(descr ""))
 )
