@@ -23,7 +23,8 @@ Not built or tested yet.
 - 0 Ω links for the first power-up: only R47 before the 3.3 V regulator and the new R96 after it. R46, R48,
   R49 and R51 are removed.
 - The 5 V output J3 is JST PH instead of a screw terminal, with a 2 A resettable fuse.
-- All SMD parts are on the bottom side, except the LEDs at the board edge and the DIP switch.
+- All SMD parts are on the bottom side, except the LEDs at the board edge, the DIP
+  switch and the buttons.
 - The solder paste opening under U1 is split into four, so a board can be made by hand with a stencil.
 - The KiCad project moved to `kicad/`.
 

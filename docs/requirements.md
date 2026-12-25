@@ -260,9 +260,10 @@ All SMD components must be on the bottom side, except:
 - SMD connectors;
 - the 4 status LEDs and the power LED;
 - the DIP switch;
+- the RESET and BOOT buttons;
 - the buzzer, if it is SMD.
 
-The buttons, the expansion socket and the GND loops are through-hole parts on the top side.
+The expansion socket and the GND loops are through-hole parts on the top side.
 
 All connectors must be on the top side.
 
