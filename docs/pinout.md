@@ -25,11 +25,11 @@ configuration is in [mcu_pinout.ioc](mcu_pinout.ioc). Connector pinouts are in
 | Motor 3 (J16) | TIM9 CH1, CH2 | PE5 — IN1, PE6 — IN2 |
 | Motor 4 (J17) | TIM2 CH3, CH4 | PA2 — IN1, PA3 — IN2 |
 | Motor current 1–4 | ADC, channels 4, 14, 15, 8 | PA4, PC4, PC5, PB0 |
-| Servo 1–6 (J18, J19, J20, J22, J23, J24) | GPIO, open drain only | PD0, PD1, PD2, PD3, PD4, PD7 |
+| Servo 1–6 (pins 1–6 of J18) | GPIO, open drain only | PD0, PD1, PD2, PD3, PD4, PD7 |
 | Current of all servos | ADC, channel 9 | PB1 |
-| Current of servo 6 (J24, gripper) | ADC, channel 5 | PA5 |
+| Current of servo 6 (gripper) | ADC, channel 5 | PA5 |
 | External LEDs (J2) | GPIO, high = on | PE2 — red, PE3 — yellow, PE4 — green |
-| Buzzer | GPIO, high = on | PE7 |
+| Buzzer | GPIO, square wave | PE7 |
 | Supply voltage | ADC, channel 11 | PC1 |
 | Blue status LEDs 1–4 (D1, D4, D5, D6) | GPIO, active low | PB12, PB13, PB14, PB15 |
 | Servo power | GPIO, high = on | PD8 |
@@ -43,6 +43,13 @@ configuration is in [mcu_pinout.ioc](mcu_pinout.ioc). Connector pinouts are in
 
 Encoder 2 must use TIM5, because TIM2 drives motors 2 and 4. Servo pins must stay open drain: they are
 pulled up to 5 V on the board.
+
+The servo headers are three rows of six pins: J18 is PWM, J19 is +5 V, J20 is GND. Pin 1 of each row is
+servo 1.
+
+The buzzer has no generator. Toggle PE7 from the interrupt of a free timer, for example TIM6, at twice the
+tone frequency. It is loudest at about 2.7 kHz. Set PE7 low when there is no sound: a constant high level
+overheats the buzzer.
 
 PB2 is connected directly to GND. Never configure it as an output.
 

@@ -11,17 +11,19 @@ Not built or tested yet.
 - ICM-42670-P replaces the MPU-6050, which is no longer produced. The firmware needs a new driver.
 - Input voltage is 6–18 V (2S–4S battery), with reverse polarity and surge protection.
 - Fixed: the tab of the 3.3 V regulator U2 was connected to GND instead of 3.3 V.
-- Servo connectors are 2.54 mm pin headers in the order GND, +5 V, PWM.
+- Servo connectors are three 6-pin 2.54 mm headers, one row each for PWM, +5 V and GND.
 - Current measurement for all servos together and for servo 6 (gripper) separately.
 - USB-C connector with a CH340N for a serial port and for loading firmware. The board is not powered from
   USB.
-- RESET and BOOT buttons. PB2 (BOOT1) is connected to GND.
+- A smaller magnetic buzzer without a generator, for different tones. The firmware must drive it with a
+  square wave.
+- RESET and BOOT buttons near the USB-C connector. PB2 (BOOT1) is connected to GND.
 - Expansion socket J28 with six free microcontroller pins, 3.3 V and 5 V.
 - Two GND loops for oscilloscope probes.
 - 0 Ω links for the first power-up: only R47 before the 3.3 V regulator and the new R96 after it. R46, R48,
   R49 and R51 are removed.
 - The 5 V output J3 is JST PH instead of a screw terminal, with a 2 A resettable fuse.
-- All SMD parts are on the bottom side, except the LEDs at the board edge.
+- All SMD parts are on the bottom side, except the LEDs at the board edge and the DIP switch.
 - The solder paste opening under U1 is split into four, so a board can be made by hand with a stencil.
 - The KiCad project moved to `kicad/`.
 

@@ -97,6 +97,7 @@ def read_parts():
         parts.append(dict(
             ref=f.GetReference(), value=f.GetValue(),
             lcsc=f.GetFieldText("LCSC Part") if f.HasField("LCSC Part") else "",
+            note=f.GetFieldText("Note") if f.HasField("Note") else "",
             footprint=str(f.GetFPID().GetLibItemName()), side=side,
             factory=smd and side == FACTORY_SIDE,
             x=mm(box.GetCenter().x), y=-mm(box.GetCenter().y),
@@ -136,9 +137,11 @@ def group(parts, by_value=True):
 def shopping_list(parts, boards):
     """One row for each LCSC number, with the quantity to buy."""
     rows = []
+    notes = {p["lcsc"]: p["note"] for p in parts if p["note"]}
     for value, refs, footprint, lcsc, n in group(parts, by_value=False):
         spare = next((s for pattern, s in SPARES if re.search(pattern, footprint)), 0)
-        rows.append((lcsc, n * boards + spare, value, refs, footprint, n))
+        rows.append((lcsc, n * boards + spare, value, refs, footprint, n,
+                     notes.get(lcsc, "")))
     return rows
 
 
@@ -261,7 +264,7 @@ def main():
         write_csv(top / "hand-soldering.csv",
                   ("Value", "Designator", "Footprint", "LCSC Part", "Quantity"), group(hand))
         write_csv(top / "all-parts.csv",
-                  ("LCSC Part", "Quantity", "Value", "Designator", "Footprint", "Per board"),
+                  ("LCSC Part", "Quantity", "Value", "Designator", "Footprint", "Per board", "Note"),
                   shopping_list(parts, args.boards))
         polar = ", ".join(p["ref"] for p in factory if re.match(r"[DQUX]\d", p["ref"]))
         (top / "README.txt").write_text(ORDER.format(

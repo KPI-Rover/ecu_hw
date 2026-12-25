@@ -104,6 +104,9 @@ Connector type: 2.54 mm pin header. Pinout:
 2. `+5V`.
 3. `PWM`.
 
+**Implementation 2.1:** three 6-pin headers side by side, one for each signal, so each row can have its own
+colour: J20 `GND` blue, J19 `+5V` red, J18 `PWM` yellow. Each servo uses one pin of each header.
+
 Implementation: `MCU`: `SERVOx_PWM`, open drain with a pull-up to 5 V. All servos share a 3 A resettable
 fuse.
 
@@ -144,6 +147,9 @@ Implementation: `MCU`: `CAN1_TX`, `CAN1_RX`.
 The controller must have an onboard buzzer controlled by the microcontroller.
 
 Implementation: `MCU`: `BUZZER_OUT`.
+
+**Implementation 2.1:** a magnetic buzzer without a generator, so the firmware can play different tones. The
+firmware must drive it with a square wave and must not keep the output high.
 
 #### REQ.17 Onboard status LEDs
 
@@ -228,8 +234,8 @@ is in [first_power_up.md](first_power_up.md).
 
 #### REQ.28 Ground loops
 
-The controller must have two GND loops for oscilloscope probes: one near the power supply and one near
-the motor drivers.
+The controller must have two GND loops for oscilloscope probes: one near the 3.3 V and 5 V outputs and
+one near the motor drivers.
 
 ## Mechanical requirements
 
@@ -253,6 +259,7 @@ All SMD components must be on the bottom side, except:
 
 - SMD connectors;
 - the 4 status LEDs and the power LED;
+- the DIP switch;
 - the buzzer, if it is SMD.
 
 The buttons, the expansion socket and the GND loops are through-hole parts on the top side.
