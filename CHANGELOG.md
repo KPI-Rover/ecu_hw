@@ -33,6 +33,8 @@ Not built or tested yet.
 - R101 is 4.7 kΩ, so the microcontroller feeds less current into the USB chip when USB is not connected.
 - The solder paste opening under U1 is split into four, so a board can be made by hand with a stencil.
 - The KiCad project moved to `kicad/`.
+- The schematic is split into A4 pages: a block diagram on page 1, then one page for each part of the board. The
+  connections did not change.
 
 ## 2.0 — 2026-04-06
 

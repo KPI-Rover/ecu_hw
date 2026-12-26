@@ -577,39 +577,39 @@
       },
       {
         "netclass": "Power",
-        "pattern": "/VM"
+        "pattern": "VM"
       },
       {
         "netclass": "Power",
-        "pattern": "/SERVO_5V"
+        "pattern": "/Servos/SERVO_5V"
       },
       {
         "netclass": "Power",
-        "pattern": "/SERVO_FUSED"
+        "pattern": "/Servos/SERVO_FUSED"
       },
       {
         "netclass": "Power",
-        "pattern": "/SERVO6_5V"
+        "pattern": "/Servos/SERVO6_5V"
       },
       {
         "netclass": "Power",
-        "pattern": "/U2_VIN"
+        "pattern": "/Power/U2_VIN"
       },
       {
         "netclass": "Power",
-        "pattern": "/MOTOR?_A"
+        "pattern": "/Motors/MOTOR?_A"
       },
       {
         "netclass": "Power",
-        "pattern": "/MOTOR?_B"
+        "pattern": "/Motors/MOTOR?_B"
       },
       {
         "netclass": "Power",
-        "pattern": "/U2_VOUT"
+        "pattern": "/Power/U2_VOUT"
       },
       {
         "netclass": "Power",
-        "pattern": "/5V_OUT"
+        "pattern": "5V_OUT"
       }
     ]
   },
@@ -750,10 +750,10 @@
       "field_names": [],
       "hop_over_size_choice": 0,
       "intersheets_ref_own_page": false,
-      "intersheets_ref_prefix": "",
+      "intersheets_ref_prefix": "[",
       "intersheets_ref_short": false,
-      "intersheets_ref_show": false,
-      "intersheets_ref_suffix": "",
+      "intersheets_ref_show": true,
+      "intersheets_ref_suffix": "]",
       "junction_size_choice": 3,
       "label_size_ratio": 0.375,
       "operating_point_overlay_i_precision": 3,
@@ -796,6 +796,38 @@
     [
       "d80008d0-ee80-417a-9156-ca013aafb66a",
       "Root"
+    ],
+    [
+      "63e1ed81-9b32-57d6-b639-72c026a9879f",
+      "Power"
+    ],
+    [
+      "d3d1a471-9a35-5913-97d9-78bfbf1b8459",
+      "Microcontroller"
+    ],
+    [
+      "41f0703f-fa41-5e3e-9f31-7cd3fa94ce31",
+      "Motors"
+    ],
+    [
+      "dab46b12-bc11-502b-a166-dbe3ff7237f7",
+      "Encoders"
+    ],
+    [
+      "748ef90b-df21-5e2e-9067-79e56e40bccb",
+      "Servos"
+    ],
+    [
+      "b50dbd58-7f89-56ba-9c9d-5f8195b3d96c",
+      "Interfaces"
+    ],
+    [
+      "4349d437-b3bb-5b69-8aad-40f95caf10c9",
+      "USB_Expansion"
+    ],
+    [
+      "d8a8ca2e-215b-570c-b981-efa041f870f6",
+      "Sensors_UI"
     ]
   ],
   "text_variables": {

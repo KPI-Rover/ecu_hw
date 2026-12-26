@@ -275,9 +275,9 @@ The board must be designed in [KiCad EDA](https://www.kicad.org/).
 
 #### REQ.205 Schematic
 
-The schematic must be a multi-page KiCad document with A3 pages.
+The schematic must be a multi-page KiCad document with A4 or A3 pages.
 
-**Implementation 2.1:** the schematic is a single A2 sheet.
+**Implementation 2.1:** nine A4 pages: a block diagram and eight pages for the parts of the board.
 
 #### REQ.206 Component ordering
 
