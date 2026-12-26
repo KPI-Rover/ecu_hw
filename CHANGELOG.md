@@ -36,6 +36,7 @@ Not built or tested yet.
 - The schematic is split into A4 pages: a block diagram on page 1, then one page for each part of the board. The
   connections did not change.
 - Straighter tracks: detours left after parts had moved are removed, and the 5V_OUT track is 0.8 mm wide all the way.
+- Ground tracks inside the ground pour are removed (211 of 217), +3.3V has one trunk width of 0.5 mm (0.4 mm only between the J28 pins), pin 11 of U4 is joined directly to capacitor C22.
 
 ## 2.0 — 2026-04-06
 
