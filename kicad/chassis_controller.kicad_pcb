@@ -20816,9 +20816,9 @@
 			(uuid "e0475403-2645-47b6-aa88-99fd28ad325a")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/external_components/KF301-5.0-2P/KF301-5.0-2P.3dshapes/KF301-5.0-2P.step"
+		(model "${KIPRJMOD}/external_components/KF301-5.0-2P/KF301-5.0-2P.3dshapes/CONN-TH_P5.00_KF301-5.0-2P.step"
 			(offset
-				(xyz 0 0 0)
+				(xyz 0 0.15 4.95)
 			)
 			(scale
 				(xyz 1 1 1)
