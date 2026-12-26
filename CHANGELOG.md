@@ -25,6 +25,12 @@ Not built or tested yet.
 - The 5 V output J3 is JST PH instead of a screw terminal, with a 2 A resettable fuse.
 - All SMD parts are on the bottom side, except the LEDs at the board edge, the DIP
   switch and the buttons.
+- Fixed after a review: wide copper from VM to the input of the 5 V converter U1 and to C49, and a ground
+  path from the output capacitors back to U1. C83 (100 nF) is next to the U1 input.
+- The compensation of U1 (R15, C8, C9) matches the 2 × 1000 µF output capacitors.
+- C84–C87 (10 µF) at the motor drivers and a low-ESR C50 slow down the voltage rise when a 4S battery is
+  connected.
+- R101 is 4.7 kΩ, so the microcontroller feeds less current into the USB chip when USB is not connected.
 - The solder paste opening under U1 is split into four, so a board can be made by hand with a stencil.
 - The KiCad project moved to `kicad/`.
 

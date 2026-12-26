@@ -199,8 +199,8 @@ source/    the repository at this version, open source/kicad in KiCad 10
 
 Soldering yourself: order the boards and a stencil for the bottom side from the
 gerber zip. Solder the bottom side with paste on a hot plate or in an oven: U1 and
-U9-U12 have a pad under the case. Then solder the LEDs on the top side and the
-through-hole parts with an iron.
+U9-U12 have a pad under the case. Then solder the LEDs, the DIP switch and the
+buttons on the top side, and the through-hole parts with an iron.
 
 Assembly at JLCPCB: 2 layers, 1.6 mm, PCB Assembly, Standard type (U7 needs it),
 assembly side Bottom. The factory places {factory} parts, {hand} are left for you.
