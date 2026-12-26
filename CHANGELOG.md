@@ -35,6 +35,7 @@ Not built or tested yet.
 - The KiCad project moved to `kicad/`.
 - The schematic is split into A4 pages: a block diagram on page 1, then one page for each part of the board. The
   connections did not change.
+- Straighter tracks: detours left after parts had moved are removed, and the 5V_OUT track is 0.8 mm wide all the way.
 
 ## 2.0 — 2026-04-06
 
