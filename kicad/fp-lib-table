@@ -1,7 +1,7 @@
 (fp_lib_table
   (version 7)
   (lib (name "AP64500SP-13")(type "KiCad")(uri "${KIPRJMOD}/external_components/AP64500SP-13/AP64500SP-13.pretty")(options "")(descr ""))
-  (lib (name "DB127V-5.08-2P-GN-S")(type "KiCad")(uri "${KIPRJMOD}/external_components/DB127V-5.08-2P-GN-S/DB127V-5.08-2P-GN-S.pretty")(options "")(descr ""))
+  (lib (name "KF301-5.0-2P")(type "KiCad")(uri "${KIPRJMOD}/external_components/KF301-5.0-2P/KF301-5.0-2P.pretty")(options "")(descr ""))
   (lib (name "HX_CYA1050-3.3UH")(type "KiCad")(uri "${KIPRJMOD}/external_components/HX_CYA1050-3.3UH/HX_CYA1050-3.3UH.pretty")(options "")(descr ""))
   (lib (name "HC9055-42R")(type "KiCad")(uri "${KIPRJMOD}/external_components/HC9055-42R/HC9055-42R.pretty")(options "")(descr ""))
   (lib (name "SN65HVD230DR")(type "KiCad")(uri "${KIPRJMOD}/external_components/SN65HVD230DR/SN65HVD230DR.pretty")(options "")(descr ""))

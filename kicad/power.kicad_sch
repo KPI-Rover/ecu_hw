@@ -8346,7 +8346,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "DB127V-5.08-2P-GN-S:CONN-TH_2P-P5.08"
+		(property "Footprint" "KF301-5.0-2P:KF301-5.0-2P"
 			(at 234.95 29.21 0)
 			(hide yes)
 			(show_name no)
@@ -8379,7 +8379,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C3018698"
+		(property "LCSC Part" "C474881"
 			(at 234.95 29.21 0)
 			(hide yes)
 			(show_name no)
