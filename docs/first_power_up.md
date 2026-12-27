@@ -10,9 +10,11 @@ You need a power supply with a current limit and a multimeter. Set 8 V and a lim
 connect motors, servos or USB. Switch the power off before you solder a link.
 
 1. With the power off, check that there is no short circuit between GND and each of: the battery input,
-   +5 V, +3.3 V.
-2. Switch on and measure +5 V at connector J3. If it is not 4.8–5.2 V, or the supply reaches the current
-   limit, stop and find the fault.
+   +5 V, +3.3 V. The multimeter may beep for a moment while the capacitors charge; a short circuit beeps
+   all the time.
+2. Switch on and measure +5 V at connector J3. The supply may reach the current limit for a moment while
+   the capacitors charge. If it stays in the limit for more than a second, or +5 V is not 5.0–5.3 V, stop
+   and find the fault.
 3. Solder R47. Measure 3.3 V at the output of U2, for example on its tab. It must be 3.2–3.4 V.
 4. Solder R96. The microcontroller now has power. Measure +3.3 V at connector J4.
 5. Connect ST-Link to J26, or USB, and load the test firmware from [bringup](../bringup).

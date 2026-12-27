@@ -5136,7 +5136,7 @@
 				)
 			)
 		)
-		(property "Value" "360"
+		(property "Value" "470"
 			(at 203.2 43.434 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5179,7 +5179,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2930158"
+		(property "LCSC Part" "C17710"
 			(at 203.2 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -5327,7 +5327,7 @@
 				)
 			)
 		)
-		(property "Value" "360"
+		(property "Value" "470"
 			(at 203.2 35.814 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5370,7 +5370,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2930158"
+		(property "LCSC Part" "C17710"
 			(at 203.2 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -5720,7 +5720,7 @@
 				)
 			)
 		)
-		(property "Value" "360"
+		(property "Value" "470"
 			(at 203.2 58.674 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5763,7 +5763,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2930158"
+		(property "LCSC Part" "C17710"
 			(at 203.2 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -5810,7 +5810,7 @@
 				)
 			)
 		)
-		(property "Value" "360"
+		(property "Value" "470"
 			(at 203.2 51.054 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5853,7 +5853,7 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C2930158"
+		(property "LCSC Part" "C17710"
 			(at 203.2 53.34 0)
 			(hide yes)
 			(show_name no)

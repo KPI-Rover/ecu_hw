@@ -206,6 +206,9 @@ Connector type: `JST PH`. Pinout:
 1. `+3.3V`.
 2. `GND`.
 
+**Implementation 2.1:** connectors `J4`, `J21` and `J28` together can take up to 0.3 A from +3.3 V. Above this
+the 3.3 V regulator `U2` can overheat. The limit is calculated for 40 °C around the board, not measured.
+
 #### REQ.24 USB serial port
 
 The controller must have a USB-C connector for a serial connection to a computer and for loading

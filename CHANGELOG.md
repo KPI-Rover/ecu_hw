@@ -39,6 +39,10 @@ Not built or tested yet.
 - Ground tracks inside the ground pour are removed (211 of 217), +3.3V has one trunk width of 0.5 mm (0.4 mm only
   between the J28 pins), pin 11 of U4 is joined directly to capacitor C22.
 - The power input J1 is a blue KF301-5.0-2P screw terminal (17 A) instead of DB127V-5.08-2P (12 A).
+- More copper for cooling the 3.3 V regulator U2: 1.8 cm² on both sides instead of 0.2 cm². The +3.3 V outputs J4,
+  J21 and J28 together can take up to 0.3 A.
+- The tracks of status LEDs 1 and 2 no longer run next to the switching node of the 5 V converter.
+- The resistors of the status LEDs are 470 Ω instead of 360 Ω, so the current stays below 5 mA.
 
 ## 2.0 — 2026-04-06
 

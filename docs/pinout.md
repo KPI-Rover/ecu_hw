@@ -60,7 +60,7 @@ A 2×5 female socket with 2.54 mm pitch. Pin 1 is GND. The names are printed nex
 | Pin | Signal | Can be used as |
 | --- | --- | --- |
 | 1 | GND | |
-| 2 | +3.3 V | |
+| 2 | +3.3 V | up to 0.3 A together with J4 and J21 |
 | 3 | PB10 | I2C2 SCL, USART3 TX, SPI2 SCK, TIM2 CH3 |
 | 4 | PB11 | I2C2 SDA, USART3 RX, TIM2 CH4 |
 | 5 | PC12 | UART5 TX, SPI3 MOSI; 10 kΩ pull-up to 3.3 V, for a one-wire serial servo bus |
