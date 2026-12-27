@@ -61,7 +61,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "power.kicad_sch"
+		(property "Sheetfile" "chassis_controller-power.kicad_sch"
 			(at 17.78 59.02 0)
 			(hide yes)
 			(show_name no)
@@ -130,7 +130,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "microcontroller.kicad_sch"
+		(property "Sheetfile" "chassis_controller-microcontroller.kicad_sch"
 			(at 111.76 150.46 0)
 			(hide yes)
 			(show_name no)
@@ -199,7 +199,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "motors.kicad_sch"
+		(property "Sheetfile" "chassis_controller-motors.kicad_sch"
 			(at 210.82 107.28 0)
 			(hide yes)
 			(show_name no)
@@ -268,7 +268,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "encoders.kicad_sch"
+		(property "Sheetfile" "chassis_controller-encoders.kicad_sch"
 			(at 25.4 107.28 0)
 			(hide yes)
 			(show_name no)
@@ -337,7 +337,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "servos.kicad_sch"
+		(property "Sheetfile" "chassis_controller-servos.kicad_sch"
 			(at 210.82 150.46 0)
 			(hide yes)
 			(show_name no)
@@ -406,7 +406,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "interfaces.kicad_sch"
+		(property "Sheetfile" "chassis_controller-interfaces.kicad_sch"
 			(at 25.4 191.1 0)
 			(hide yes)
 			(show_name no)
@@ -475,7 +475,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "usb_expansion.kicad_sch"
+		(property "Sheetfile" "chassis_controller-usb_expansion.kicad_sch"
 			(at 111.76 191.1 0)
 			(hide yes)
 			(show_name no)
@@ -544,7 +544,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sensors_ui.kicad_sch"
+		(property "Sheetfile" "chassis_controller-sensors_ui.kicad_sch"
 			(at 25.4 150.46 0)
 			(hide yes)
 			(show_name no)

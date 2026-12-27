@@ -180,7 +180,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/6c1dc0d4-cda3-451e-bda6-c660989cda49")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -390,7 +390,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/c39eddd7-9cf8-4c4b-a601-5eff43a085bd")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -786,7 +786,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/170d1ca2-dbaf-4838-b7ef-42da6e2ba4d6")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -996,7 +996,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/51b5d9bd-0e91-46f1-8cfb-e7e03337fea5")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1479,7 +1479,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/d4688e40-5525-46b9-8bba-98d9da078d44")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3567,7 +3567,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/32877f46-f7ef-4200-9929-e55b1f2a6246")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3837,7 +3837,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/1591335f-a785-41e5-b795-b9d7236de68b")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4320,7 +4320,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/1c6b3230-b1e8-468e-96e1-97785497ae21")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4754,7 +4754,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/6ed3bbca-7d81-4e57-ac5b-f49ed36ce023")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6839,7 +6839,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/111711de-249f-45d1-904b-113d33d259c7")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -6952,7 +6952,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/376d2a1e-20a6-4628-a50d-97258b5d98c5")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -7075,7 +7075,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/ed51300e-248a-4464-8981-34a9575772b7")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7558,7 +7558,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/59cadf77-9714-41cd-9218-d4992ba1456e")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7936,7 +7936,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/88775f2e-cb82-4e0b-8587-8da9a8527886")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -8110,7 +8110,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/e17c03b1-d5b3-4327-817f-2c52639a557e")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8694,7 +8694,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/9737d55e-eb80-4516-9af5-1d81d37ac046")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -8860,7 +8860,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/763b3258-f7c4-4961-bb17-aa58fc9a4273")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -12211,7 +12211,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/24aa5339-18e8-4202-a0bd-72521751141c")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12459,7 +12459,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/91a1b084-2b0a-4d7f-a676-65ce2ddca8b3")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -12942,7 +12942,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/1541f6ec-021e-4c34-b634-2a43535ca567")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13327,7 +13327,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/eb1a0821-4777-4bd8-884e-d78998a8bdeb")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13690,7 +13690,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/7cf27e15-e755-4eab-8a95-7f58d0881899")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14184,7 +14184,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/51295d56-827f-4c36-9d7c-3b59f5803a65")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14394,7 +14394,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/ee0068a4-cd1b-4e9c-9833-84e54eac35ae")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14779,7 +14779,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/90633ccb-a37f-453f-8c47-7a94adc1af32")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15152,7 +15152,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/c3ec5fd4-2e57-44aa-bfba-0dea056cca19")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15676,7 +15676,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/cfe06245-5d8f-4c7a-bb61-f3d3272b5b91")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -15850,7 +15850,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/74de366a-7787-484f-ae58-8d9be6e9dd85")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16295,7 +16295,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/3301cdc0-1f87-41f4-ab94-4a7b3420b27e")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16536,7 +16536,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/31e5f184-61c7-4b81-89b3-f8ba69da8297")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16817,7 +16817,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/f55230c1-6d8e-4f26-9547-faf47de61160")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17027,7 +17027,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/dd8a7163-8d31-44fd-97eb-17c6cb37dac0")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17510,7 +17510,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/8b156093-3b89-4761-86ad-b92c421e6855")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17895,7 +17895,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/cd5d46cb-ff74-42f3-93a8-4515702c6b8d")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -18368,7 +18368,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/f5765855-5a4f-454d-9952-7234edbe983c")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
@@ -18491,7 +18491,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/0795fff0-d1d8-4039-b079-cee79f1a4e43")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20574,7 +20574,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/eb8d6c2d-4d36-4bfd-bf97-54016db22e22")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20915,7 +20915,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/56d10ec5-36d2-49f7-813f-b0217272046a")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21125,7 +21125,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/9022c00b-1f5c-4847-93f3-c1a88961f9ca")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21559,7 +21559,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/ec25fc97-8fca-476c-bccc-408652a50ead")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22053,7 +22053,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/7fd49391-7783-4b9c-a07b-7b84c0eddbf6")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22306,7 +22306,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/f42cf1f5-4277-4512-b4e2-a4d3a21787c4")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22473,7 +22473,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/f9453ece-3b8c-4568-b6c6-575d574068d3")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22640,7 +22640,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/9e00b768-cdcf-4499-a3ed-8ed04ca0fecf")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22807,7 +22807,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/8e790435-168b-4779-bfde-34db2c2de0bf")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23170,7 +23170,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/6d107fed-a9d8-4999-ad3d-31f62212ac7d")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23337,7 +23337,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/a57c35bc-f747-4a8a-8a2e-75771c8e2a0b")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23504,7 +23504,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/4a12205e-ba14-4f1a-8696-cd6497c8b6c6")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23671,7 +23671,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/a3524c68-25a6-4b40-a54b-bed3d5afcc88")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23838,7 +23838,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/02dec362-36f3-4022-9cff-8a3903e5afe4")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24241,7 +24241,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/46239182-e4b4-4e71-b24a-5040fc9b30a0")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24408,7 +24408,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/a3cdff56-eeda-4281-bc04-279032274c40")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24575,7 +24575,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/8bc849d5-5e8a-4b54-906e-9590fd2f4f0a")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24743,7 +24743,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/7d83f40b-3d43-4dc5-a08b-2a0a095918bc")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24911,7 +24911,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/f924cde7-1cec-4194-85ff-7f970d438444")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25078,7 +25078,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/d88ca06e-32a9-4c32-934f-c8c11364139c")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25245,7 +25245,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/c4706084-be81-432d-960c-999a7bf3fce8")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25412,7 +25412,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/1ffae577-0f43-4fa5-9da9-c911e9d98fb5")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25579,7 +25579,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/95039b77-7937-4653-bcf6-53f61f3a129a")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25747,7 +25747,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/56f31f02-79d7-485c-9ede-1dc6d492e81b")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25914,7 +25914,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/6c8f7b18-aefe-4216-b089-c5a5a93d1fa5")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26081,7 +26081,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/d1c00ad1-d360-4f1a-87fe-87750d556b9e")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26248,7 +26248,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/883964c8-9fd0-4c8b-b375-1c693e9ab62d")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26416,7 +26416,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/c2a5e7c3-5cfe-42f2-acdd-6890ab5238d7")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26583,7 +26583,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/69572b58-4265-40d9-a6a1-52c239d31434")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26750,7 +26750,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/2c33ff5a-1138-4581-b56d-c58c7db6fe94")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26918,7 +26918,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/26eff6a7-acf6-4f2f-ba5a-d0df2d5f1316")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27085,7 +27085,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/52766ceb-410b-4db4-b5b3-d00ce3a81c63")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27252,7 +27252,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/8bf43a54-eced-4bf2-8655-716d50217b61")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27419,7 +27419,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/a9b1e0d1-cb26-4e4a-9c88-100885853e2b")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27749,7 +27749,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/0fa720a6-2dd2-4b7f-bc17-8be57d6dae52")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27916,7 +27916,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/dcf81da0-d663-4809-9e5e-b3a77dfa0233")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28303,7 +28303,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/f92dd1c3-d272-4fe3-bbda-36c956c4743a")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28470,7 +28470,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/85e1a33b-e982-4341-95f3-2813240ab901")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28638,7 +28638,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/7392a5e7-2b8c-4bb8-a07e-dbd889f7eac8")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28806,7 +28806,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/6a208869-f48a-4bae-92ed-f49df8cffc3a")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28973,7 +28973,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/6c2c2b6a-ccb8-4172-a6ad-e9804be08f90")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29140,7 +29140,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/1138eb5d-364f-400a-8d81-d162f4f05139")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29307,7 +29307,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/200cb83f-45d2-4863-9700-6e2864829399")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29475,7 +29475,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/8da920ec-4c99-4d8c-87b1-7a9f30f48ed5")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29642,7 +29642,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/11383d91-183c-4677-bde5-fe476f145772")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29809,7 +29809,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/1554213f-e433-4c83-9d59-f8c1d65391ea")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29976,7 +29976,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/4b533c89-18be-41e2-845d-a8018d4d8fb8")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30143,7 +30143,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/bd9bf164-4c53-42c2-ba85-b0ab14dc943d")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30310,7 +30310,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/53f35bd7-c2d2-47f9-b4ef-b38b45726c05")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30477,7 +30477,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/18642ed4-8977-469b-8712-3b3c1153d167")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30645,7 +30645,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/185a4557-df04-4124-80f6-9c76e2622927")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30812,7 +30812,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/e92f75c8-35aa-4e54-a094-101b2dd87528")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30979,7 +30979,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/b621b1ed-549c-4d7c-b008-042e5335ef51")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31146,7 +31146,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/48b3a919-94ec-4a63-8a9c-985e066425c4")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31314,7 +31314,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/f2bfb7dc-2a2e-4c28-860e-8dd33cd45daa")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31482,7 +31482,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/cdb5d1b8-5d94-42a0-b522-99438bf63c23")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -31649,7 +31649,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/4f7523fa-00c6-48fd-87d7-c2a03d904a5c")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32053,7 +32053,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/0b46bc9d-a963-447f-b0ab-b9ba0c1f3690")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32220,7 +32220,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/1e164e80-f15c-42f2-8632-492a4ff05b4a")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32387,7 +32387,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/02f107c1-4bf6-4929-a91f-c45517c085a9")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32554,7 +32554,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/5a5bc02b-15ca-4140-9843-5b4761c96d10")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32721,7 +32721,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/98543b4c-cde6-4740-9eae-b159ec25bb7c")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -32880,7 +32880,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/7aa3057b-bf18-46a1-a50c-8f3eb3ee4bf8")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33143,7 +33143,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/3c013667-01da-4e8d-bc82-a11cd22803bd")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(zone_connect 1)
 		(attr exclude_from_pos_files exclude_from_bom allow_soldermask_bridges)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -33335,7 +33335,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/8d2109fb-35f0-422b-b1c3-860da3650629")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33750,7 +33750,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/212deda2-4659-4bf9-9703-5a3bf1cfabbe")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -33917,7 +33917,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/cad7cfac-9c16-4c71-952a-9b3197c6039d")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34084,7 +34084,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/4d314e70-93e5-491c-814d-d55a3a6ea80c")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34251,7 +34251,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/80014204-6fa3-41ab-9115-9669b1e0936a")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34418,7 +34418,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/306a6d07-167e-463b-8408-3c47f8750c15")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34585,7 +34585,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/da94bfe2-7acf-4a3a-938a-87b52ad3ac57")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -34733,7 +34733,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/7bd7bd22-f4da-4558-859c-6787a4a4775d")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr exclude_from_pos_files exclude_from_bom allow_missing_courtyard)
 		(net_tie_pad_groups "1, 2")
 		(duplicate_pad_numbers_are_jumpers no)
@@ -34846,7 +34846,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/7c1b3ddd-4be5-47db-9f01-27607c97c828")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35014,7 +35014,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/62de24f6-c186-43e8-9bae-0ce08134d8a6")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35182,7 +35182,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/f0f54aff-6687-4428-b752-11eccc22704b")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35349,7 +35349,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/70eb0059-1bee-4649-acd5-32afe734d3e2")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35516,7 +35516,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/7fdc1de8-d31b-4d52-b121-da2519d29594")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35683,7 +35683,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/d2417da9-50f4-4599-8ffe-600dbe99881a")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -35850,7 +35850,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/fa1c8e7d-8d47-4c8c-a28f-355ae105779e")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36017,7 +36017,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/d11e04d7-4390-437e-8fb3-3152a4e3bc8c")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36184,7 +36184,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/da211010-9d80-41bb-bb63-68e0c598ea22")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36351,7 +36351,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/f7c78cb0-bc8a-4bd7-bbe4-c773c7eaca18")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36518,7 +36518,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/15225cc6-e38d-49e0-9cf1-070bbc887d4b")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36685,7 +36685,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/e04dac74-c202-4e9a-a2a0-280f52cfe67c")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -36852,7 +36852,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/fac20e80-16c2-4256-a1a1-b3a8526d352b")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37019,7 +37019,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/1aeef452-7cd8-4eff-be9c-916f30280ac9")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37186,7 +37186,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/15b87ad6-1534-4704-b9ec-835e195521ed")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37353,7 +37353,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/273dc67d-82e1-46f5-9d46-0c71a03a5bc1")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37521,7 +37521,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/d78fa306-26a7-48e8-8a4c-9980923af95a")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37688,7 +37688,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/9e7f45b2-968e-4b68-946a-a4735c3a7c94")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -37855,7 +37855,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/dce1099b-1519-4865-94a0-fe1486da7b28")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38242,7 +38242,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/ddb14b00-705e-47f8-8619-3a521d0a4dd6")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38409,7 +38409,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/b02a7ec7-cc23-4acd-9356-925e1fe714fb")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38577,7 +38577,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/e0887662-45ee-4355-86fa-1d19a7708881")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -38964,7 +38964,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/e8caf106-1a50-42bb-98f2-fd140f51390d")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39131,7 +39131,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/107a67a9-e355-451e-ac9e-66774968c7fe")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39298,7 +39298,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/1de58e05-8ca0-4423-94e1-8c2faef487f5")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39465,7 +39465,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/78ce7d9c-5fae-48f4-b38f-284a1d0cfca4")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39632,7 +39632,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/c0d0e2e1-4f1d-4569-863b-d679821558ac")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -39799,7 +39799,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/3a11216e-5a3f-4ee8-85bc-dbde7bcda9e3")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40186,7 +40186,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/b1e930ba-659c-47fa-92d1-53bd155dd48a")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40353,7 +40353,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/efc3398c-c34b-4196-887c-fa3fc633dcf0")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40520,7 +40520,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/240d552c-a62b-4a43-b8da-32f7c2446a16")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40687,7 +40687,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/a5d68864-b639-4a0b-93b4-31ab80915c6b")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -40854,7 +40854,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/b4ecca95-3108-45a2-9758-299f565a4081")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41021,7 +41021,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/4fa1ca70-75cb-4646-baf0-337d7f12beec")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41179,7 +41179,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/c1b7ecf2-60d4-4cc4-88f1-0d2d45f16628")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41471,7 +41471,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/8caa7bc9-36ad-42eb-b315-dd0d8e8eb7c5")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41721,7 +41721,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/651be391-5d7a-4156-a3c9-3231fecd8e53")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -41888,7 +41888,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/8a7570cd-e0c5-4f27-9844-6a9cdc0ba901")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42055,7 +42055,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/5afbd108-fa7b-45d2-9ce8-7c3491515e9d")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42222,7 +42222,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/a8227ac9-9115-45db-bb55-dabd58323800")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42389,7 +42389,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/4879ec01-6ae6-4a3d-a835-eaad13dc2e77")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42556,7 +42556,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/3d5e2377-8f27-49c4-a1c8-8629c68e5606")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -42970,7 +42970,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/e8fcc3b7-1fd5-4e7e-8e94-032a86f8f01e")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43137,7 +43137,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/da580bc0-eed9-438e-8daa-0cf9d3e8005f")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43304,7 +43304,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/41e7f69d-d541-4836-8a42-4f6a108512f4")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43471,7 +43471,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/8ab26960-2133-4166-8f84-22685a58cda2")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43638,7 +43638,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/0926fa48-84e1-44d4-ae72-c21e3c397771")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43805,7 +43805,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/e9dea1b8-ff8d-4d34-bb7b-9bc8e0cfc13e")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -43972,7 +43972,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/6931e8d1-e34e-400c-bdcf-3f8db6bec866")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44139,7 +44139,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/f5cee30c-57e1-48ba-845a-d55b188d2ecf")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44306,7 +44306,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/b7939e92-04c2-4f5f-a5de-11cbdadb8933")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44473,7 +44473,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/9b758cfe-e2d6-4b41-80ee-662047d1d569")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -44887,7 +44887,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/0573c2f4-49dc-4ee6-bc3c-164749864669")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45054,7 +45054,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/fd446f7d-ae73-4f48-9012-0ea497134830")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45221,7 +45221,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/0c4de11b-91bc-4d30-8291-630d3bcbbeec")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45389,7 +45389,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/3c5d73d2-e4ce-4580-ae2e-431ea40d51bd")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45543,7 +45543,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/c450dc8e-ec90-4d21-9bf4-4bfa3d6cca7f")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45762,7 +45762,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/b19939b9-e3d1-4e40-aa9a-62c2749f8e65")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -45920,7 +45920,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/ef468fe1-91e6-4fd1-aeeb-c1a376899608")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46225,7 +46225,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/8c6fab25-d033-4be2-a326-d81acb85e654")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46392,7 +46392,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/ce6ebe23-19d6-44ce-830d-09d03bf6c424")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46559,7 +46559,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/3340af96-9668-4edf-8ea8-11b6997c120d")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46726,7 +46726,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/9ef37aa1-62f3-469a-8fdc-e728960ee74c")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -46893,7 +46893,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/3cc158e9-56dd-46a9-97ac-3d67c62242a7")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47060,7 +47060,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/1b93fcfe-19b2-4740-b587-3a497801d220")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47227,7 +47227,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/03f80f65-f3a9-4065-8c27-f9bf054c5a65")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47395,7 +47395,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/562ca72c-ad6a-4f57-b726-e1b99b55d32f")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47562,7 +47562,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/576ec01e-577d-4604-ae26-80c0f78ba2fa")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47729,7 +47729,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/cd193dad-6a74-4db8-a6f8-801708f2106d")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -47896,7 +47896,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/0b47df45-ae50-4665-b70d-103028d56deb")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48063,7 +48063,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/b57f38ca-9af4-4d7c-866d-06caa3824d92")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48230,7 +48230,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/d1e585b4-0836-4b70-939d-067a97129a18")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48398,7 +48398,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/ff7af08b-b340-4764-812b-34184e0dbc8e")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48565,7 +48565,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/2877d504-1c09-420a-a163-cbd7457f3104")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48732,7 +48732,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/76aa8f16-6b36-4b87-9aff-78b2d8258285")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -48899,7 +48899,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/59a18d78-deb8-40e1-8009-f03507cfc449")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49066,7 +49066,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/2fc45556-14b3-41a4-b59d-584ad362d16a")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49233,7 +49233,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/fbcf2ab4-a82e-41af-93c3-73e1ff970f84")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49400,7 +49400,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/6bf44abb-cccc-4210-903f-0f8a577196b1")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49567,7 +49567,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/af12cab6-6905-41ff-9472-2520be000701")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49734,7 +49734,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/cc659446-503a-423e-b782-46db03255622")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -49901,7 +49901,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/a2e4873c-7ff1-4386-8f66-9bb7d4cb5df5")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50068,7 +50068,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/0de975d4-fea9-4f06-b33b-0929eab68376")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50235,7 +50235,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/d5a733b6-d79a-4531-904f-28b8bd17390c")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50402,7 +50402,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/ec47cc0a-058a-4b9b-8180-194b361e01ec")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50569,7 +50569,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/695fa7b3-b32f-4100-817a-6959e48e37a0")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -50895,7 +50895,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/71d84a96-e2d0-4912-8166-9aa02c50c458")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51062,7 +51062,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/aa02ae2e-8c4c-4a4c-81e6-3b9deab92f05")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51229,7 +51229,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/3477cf15-5010-4acb-89b5-2063df469472")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51396,7 +51396,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/c3b67639-3a84-4a34-adbc-96b0f4449b01")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51563,7 +51563,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/f0e9e308-1aa6-4e60-b2b2-6932c73f81d3")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51730,7 +51730,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/cd630bf3-4c4b-44b9-bcc3-670979091187")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -51897,7 +51897,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/057c8cdc-6aa9-4cda-96df-722f0182c271")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52064,7 +52064,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/7c963cab-488f-4bb0-b4c9-eb390e25ac8a")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52231,7 +52231,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/76e41f99-be8b-49e2-919e-cc0755d4d9ba")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52557,7 +52557,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/51b5e69c-01a0-4743-8829-ca7f8763ab37")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52724,7 +52724,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/1a918798-a4af-4107-b448-42df4d3b7425")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -52878,7 +52878,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/778da00c-a2c8-4b95-820a-018afa251aa6")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -53776,7 +53776,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/c9487df0-5dc0-44eb-87d4-b8a49083f4e0")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54153,7 +54153,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/51a79ffe-b4f5-4fee-ae93-3db4a2cb13ea")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54320,7 +54320,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/d90553bf-182c-4c2f-903f-e4f837b04962")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54487,7 +54487,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/20636bdd-0df2-4452-ba71-035d2ac037ba")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54655,7 +54655,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/89b81597-2118-4d25-bc36-3582799b3574")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54822,7 +54822,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/4968b8f3-c1bd-4bb2-8e94-4ac71569d6ab")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -54989,7 +54989,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/d0b60d1f-6117-4672-a13b-de7af1497d9b")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55156,7 +55156,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/7b648d76-cd68-40a8-8811-8c765b839942")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55323,7 +55323,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/d14789bd-a1e2-43d7-9262-6b2d57ea1440")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55490,7 +55490,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/fba7a5c5-9b40-4a43-8f3b-f7ee88c4977e")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55648,7 +55648,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/b2acc477-aca0-49b2-b4b8-1126543013d7")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -55944,7 +55944,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/b132964a-6c56-4830-8b63-21523e94e856")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56102,7 +56102,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/57e1a86f-946c-4b72-8605-6e6c344ad456")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56399,7 +56399,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/9291d47e-c414-4f62-8a54-210abb3eb84a")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56566,7 +56566,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/6b12377a-1ccb-43de-b33d-84c961337e15")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56733,7 +56733,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/45630e46-43ea-4a00-9bb1-e7f62ed2174f")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -56900,7 +56900,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/b60cb8bf-84f1-4466-90a0-95d3073abd14")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57067,7 +57067,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/15bbd90d-31e8-45eb-a041-d4e0005e9b7c")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57234,7 +57234,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/d0b0642a-27ea-47ab-9087-7d34ce01e3a2")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57401,7 +57401,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/b23b31b0-cf80-42cc-b642-dd12acdbeeee")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57568,7 +57568,7 @@
 		)
 		(path "/b50dbd58-7f89-56ba-9c9d-5f8195b3d96c/ecc15fff-c744-40a0-a275-45db4fe36bb8")
 		(sheetname "/Interfaces/")
-		(sheetfile "interfaces.kicad_sch")
+		(sheetfile "chassis_controller-interfaces.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -57735,7 +57735,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/6858800c-ee2a-405f-b9cc-3bdfbd317100")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58149,7 +58149,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/1f0a9707-6342-43f8-a9ee-10198536c89a")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58316,7 +58316,7 @@
 		)
 		(path "/dab46b12-bc11-502b-a166-dbe3ff7237f7/c51a41de-06f7-44fb-b775-f182c790487e")
 		(sheetname "/Encoders/")
-		(sheetfile "encoders.kicad_sch")
+		(sheetfile "chassis_controller-encoders.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58474,7 +58474,7 @@
 		)
 		(path "/4349d437-b3bb-5b69-8aad-40f95caf10c9/f190b930-3461-4bdc-9810-7da1207d55bc")
 		(sheetname "/USB_Expansion/")
-		(sheetfile "usb_expansion.kicad_sch")
+		(sheetfile "chassis_controller-usb_expansion.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -58899,7 +58899,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/2a129422-3c50-4a56-82e0-6dde8f52b3d3")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59053,7 +59053,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/15fd2d3f-f279-40df-9ee6-a6e3dfc501eb")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59234,7 +59234,7 @@
 		)
 		(path "/63e1ed81-9b32-57d6-b639-72c026a9879f/f7cef989-73b1-49cc-ae0b-5cd4a543f88a")
 		(sheetname "/Power/")
-		(sheetfile "power.kicad_sch")
+		(sheetfile "chassis_controller-power.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59530,7 +59530,7 @@
 		)
 		(path "/748ef90b-df21-5e2e-9067-79e56e40bccb/74bec58a-76ae-42cd-9141-a88ec4e0d907")
 		(sheetname "/Servos/")
-		(sheetfile "servos.kicad_sch")
+		(sheetfile "chassis_controller-servos.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59697,7 +59697,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/ca2b2da8-037b-4ec4-bb86-1a3964fbc5a0")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -59864,7 +59864,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/371dde61-c282-46b4-8617-4b6a39e8ea63")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60031,7 +60031,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/aa906e96-bb88-4e37-bb39-196b44a768d2")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60199,7 +60199,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/ee503a00-c9e1-4b4e-bdc4-60154bcf5f37")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60366,7 +60366,7 @@
 		)
 		(path "/d3d1a471-9a35-5913-97d9-78bfbf1b8459/865dea5d-51eb-4609-938e-4bd202c928c3")
 		(sheetname "/Microcontroller/")
-		(sheetfile "microcontroller.kicad_sch")
+		(sheetfile "chassis_controller-microcontroller.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60533,7 +60533,7 @@
 		)
 		(path "/41f0703f-fa41-5e3e-9f31-7cd3fa94ce31/16a37f22-d463-4637-824e-3f6bb5e3c729")
 		(sheetname "/Motors/")
-		(sheetfile "motors.kicad_sch")
+		(sheetfile "chassis_controller-motors.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60700,7 +60700,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/de3872a7-b109-4d49-bd09-3f17ab684df5")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -60867,7 +60867,7 @@
 		)
 		(path "/d8a8ca2e-215b-570c-b981-efa041f870f6/6f5f2215-09e6-4844-ab11-20571855b79b")
 		(sheetname "/Sensors_UI/")
-		(sheetfile "sensors_ui.kicad_sch")
+		(sheetfile "chassis_controller-sensors_ui.kicad_sch")
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
