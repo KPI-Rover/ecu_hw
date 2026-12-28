@@ -1,0 +1,4 @@
+CONN-TH_P5.00_KF301-5.0-2P.step
+3D model of the KF301-5.0-2P terminal (LCSC C474881), unchanged.
+Source: JLCEDA/EasyEDA Official Library, https://easyeda.com, https://lceda.cn/
+Copyright belongs to JLCEDA/EasyEDA. Downloaded 2026-12-26.

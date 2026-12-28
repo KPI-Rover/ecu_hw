@@ -1,0 +1,1202 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "d80008d0-ee80-417a-9156-ca013aafb66a")
+	(paper "A4")
+	(title_block
+		(title "KPI Rover chassis controller (ECU)")
+		(date "2026-12-23")
+		(rev "${BOARD_VERSION}")
+		(comment 1 "Input 6-18 V (2S-4S). Motor drivers on board. Servo outputs: open drain only.")
+	)
+	(lib_symbols
+	)
+	(text "KPI Rover chassis controller (ECU): block diagram"
+		(exclude_from_sim no)
+		(at 17.78 14 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "5f43eb06-da45-56b1-9e13-7e00f63d37ee")
+	)
+	(text "Red: power.  Blue: signals.  Every block is a separate page. A framed label on a page is a net that continues on other pages,\nthe page numbers are in brackets next to it."
+		(exclude_from_sim no)
+		(at 17.78 21.5 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "4f6d095d-e28d-5137-b2e4-12d6adb4cd95")
+	)
+	(sheet
+		(at 17.78 35.56)
+		(size 259.08 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 255 255 255 0.0000)
+		)
+		(uuid "63e1ed81-9b32-57d6-b639-72c026a9879f")
+		(property "Sheetname" "Power"
+			(at 17.78 34.76 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "chassis_controller-power.kicad_sch"
+			(at 17.78 59.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chassis_controller"
+				(path "/d80008d0-ee80-417a-9156-ca013aafb66a"
+					(page "2")
+				)
+			)
+		)
+	)
+	(text "J1: battery 6-18 V.  U1: VM to 5 V, 5 A.  U2: 5 V to 3.3 V.\nJ3: 5 V output, 2 A fuse F1.  J4: 3.3 V output."
+		(exclude_from_sim no)
+		(at 20.28 38.56 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "a43541ae-2f36-5593-93e3-14b634caceb7")
+	)
+	(text "Page 2"
+		(exclude_from_sim no)
+		(at 274.86 56.92 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "611fc051-3d7a-5e1a-a173-fa455bdb1817")
+	)
+	(sheet
+		(at 111.76 78.74)
+		(size 71.12 71.12)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 255 255 255 0.0000)
+		)
+		(uuid "d3d1a471-9a35-5913-97d9-78bfbf1b8459")
+		(property "Sheetname" "Microcontroller"
+			(at 111.76 77.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "chassis_controller-microcontroller.kicad_sch"
+			(at 111.76 150.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chassis_controller"
+				(path "/d80008d0-ee80-417a-9156-ca013aafb66a"
+					(page "3")
+				)
+			)
+		)
+	)
+	(text "U4: STM32F407VGT6\nX1: crystal 8 MHz\nJ26: SWD\nSW1, SW2: RESET, BOOT\nTP1, TP2: GND loops"
+		(exclude_from_sim no)
+		(at 114.26 81.74 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "89a88813-a81d-5173-b4f7-1fb4c9d2dd77")
+	)
+	(text "Page 3"
+		(exclude_from_sim no)
+		(at 180.88 148.36 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "b39f9e42-25d2-5c4a-ba56-e2773abb3492")
+	)
+	(sheet
+		(at 210.82 78.74)
+		(size 58.42 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 255 255 255 0.0000)
+		)
+		(uuid "41f0703f-fa41-5e3e-9f31-7cd3fa94ce31")
+		(property "Sheetname" "Motors"
+			(at 210.82 77.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "chassis_controller-motors.kicad_sch"
+			(at 210.82 107.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chassis_controller"
+				(path "/d80008d0-ee80-417a-9156-ca013aafb66a"
+					(page "4")
+				)
+			)
+		)
+	)
+	(text "U9-U12: DRV8251A\nJ12, J13, J16, J17: motors\nCurrent limit 1.9 A"
+		(exclude_from_sim no)
+		(at 213.32 81.74 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "1e1d0ea1-6787-5e91-9242-a5685d0fc926")
+	)
+	(text "Page 4"
+		(exclude_from_sim no)
+		(at 267.24 105.18 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "a9c8a70e-7e59-5ee1-a178-ef6a46b10f55")
+	)
+	(sheet
+		(at 25.4 78.74)
+		(size 58.42 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 255 255 255 0.0000)
+		)
+		(uuid "dab46b12-bc11-502b-a166-dbe3ff7237f7")
+		(property "Sheetname" "Encoders"
+			(at 25.4 77.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "chassis_controller-encoders.kicad_sch"
+			(at 25.4 107.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chassis_controller"
+				(path "/d80008d0-ee80-417a-9156-ca013aafb66a"
+					(page "5")
+				)
+			)
+		)
+	)
+	(text "J7-J10: encoders\nRC filters 1 kOhm + 1 nF"
+		(exclude_from_sim no)
+		(at 27.9 81.74 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "e56aea7c-1165-51a7-ad68-75ce3fc1fdb0")
+	)
+	(text "Page 5"
+		(exclude_from_sim no)
+		(at 81.82 105.18 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "7bfcd753-c8c1-5e86-adbd-089de113f01e")
+	)
+	(sheet
+		(at 210.82 121.92)
+		(size 58.42 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 255 255 255 0.0000)
+		)
+		(uuid "748ef90b-df21-5e2e-9067-79e56e40bccb")
+		(property "Sheetname" "Servos"
+			(at 210.82 121.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "chassis_controller-servos.kicad_sch"
+			(at 210.82 150.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chassis_controller"
+				(path "/d80008d0-ee80-417a-9156-ca013aafb66a"
+					(page "6")
+				)
+			)
+		)
+	)
+	(text "Q1, Q4: power switch, F2: fuse\nJ18-J20: 6 servos\nU13, U14: current sensing"
+		(exclude_from_sim no)
+		(at 213.32 124.92 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "c6beca45-c62e-5184-a9db-0a6b2fd4a12f")
+	)
+	(text "Page 6"
+		(exclude_from_sim no)
+		(at 267.24 148.36 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "2eaef412-60e6-5691-9d79-ed6803a5e174")
+	)
+	(sheet
+		(at 25.4 167.64)
+		(size 58.42 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 255 255 255 0.0000)
+		)
+		(uuid "b50dbd58-7f89-56ba-9c9d-5f8195b3d96c")
+		(property "Sheetname" "Interfaces"
+			(at 25.4 166.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "chassis_controller-interfaces.kicad_sch"
+			(at 25.4 191.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chassis_controller"
+				(path "/d80008d0-ee80-417a-9156-ca013aafb66a"
+					(page "7")
+				)
+			)
+		)
+	)
+	(text "J5, J6: UART.  J21: I2C\nU8, J25: CAN\nJ14, J15: ultrasonic sensors"
+		(exclude_from_sim no)
+		(at 27.9 170.64 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "623a0d50-919f-51bd-902c-17b6f8803eef")
+	)
+	(text "Page 7"
+		(exclude_from_sim no)
+		(at 81.82 189 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "873c8892-d6fe-5272-8a73-020f872506a4")
+	)
+	(sheet
+		(at 111.76 167.64)
+		(size 60.96 22.86)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 255 255 255 0.0000)
+		)
+		(uuid "4349d437-b3bb-5b69-8aad-40f95caf10c9")
+		(property "Sheetname" "USB_Expansion"
+			(at 111.76 166.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "chassis_controller-usb_expansion.kicad_sch"
+			(at 111.76 191.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chassis_controller"
+				(path "/d80008d0-ee80-417a-9156-ca013aafb66a"
+					(page "8")
+				)
+			)
+		)
+	)
+	(text "J27, U15: USB-C to USART1\nJ28: expansion socket"
+		(exclude_from_sim no)
+		(at 114.26 170.64 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "a17c0d39-2786-5049-8514-48db1bc3aa24")
+	)
+	(text "Page 8"
+		(exclude_from_sim no)
+		(at 170.72 189 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "a08d6e8a-93c2-5f57-be93-6163f08590b9")
+	)
+	(sheet
+		(at 25.4 121.92)
+		(size 58.42 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill
+			(color 255 255 255 0.0000)
+		)
+		(uuid "d8a8ca2e-215b-570c-b981-efa041f870f6")
+		(property "Sheetname" "Sensors_UI"
+			(at 25.4 121.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "chassis_controller-sensors_ui.kicad_sch"
+			(at 25.4 150.46 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "chassis_controller"
+				(path "/d80008d0-ee80-417a-9156-ca013aafb66a"
+					(page "9")
+				)
+			)
+		)
+	)
+	(text "U7: IMU ICM-42670-P\nBUZZER1, DIP switch U3\nStatus LEDs, J2: external LEDs"
+		(exclude_from_sim no)
+		(at 27.9 124.92 0)
+		(effects
+			(font
+				(size 1.7 1.7)
+			)
+			(justify left top)
+		)
+		(uuid "5e2bed63-4cbc-546d-aafc-6a4fa6f7a8ea")
+	)
+	(text "Page 9"
+		(exclude_from_sim no)
+		(at 81.82 148.36 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(bold yes)
+			)
+			(justify right bottom)
+		)
+		(uuid "2a4e0813-0061-5c91-9e6b-c42768becc12")
+	)
+	(polyline
+		(pts
+			(xy 147.32 58.42) (xy 147.32 78.74)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "a697f02a-8ce5-509e-bd53-4b8d1ac84af8")
+	)
+	(polyline
+		(pts
+			(xy 147.32 78.74) (xy 146.42 76.34) (xy 148.22 76.34) (xy 147.32 78.74)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "40ffc442-cb8e-5991-ab77-8a36868e7310")
+	)
+	(text "+3.3V"
+		(exclude_from_sim no)
+		(at 148.8 66 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 180 40 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "f24d0469-08c9-544b-b521-3088ffb0608f")
+	)
+	(polyline
+		(pts
+			(xy 240.03 58.42) (xy 240.03 78.74)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "3501f3d0-20e5-5d9e-8476-d1329a74bc32")
+	)
+	(polyline
+		(pts
+			(xy 240.03 78.74) (xy 239.13 76.34) (xy 240.93 76.34) (xy 240.03 78.74)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "ac3ca890-f8d8-5611-ba43-d8429ecd68ac")
+	)
+	(text "VM, +3.3V"
+		(exclude_from_sim no)
+		(at 241.5 66 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 180 40 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "f8a4f42a-5343-55db-b233-77cace47c386")
+	)
+	(polyline
+		(pts
+			(xy 273.05 58.42) (xy 273.05 135.89) (xy 269.24 135.89)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f4d90631-cab9-5589-ac37-33a40c1491b0")
+	)
+	(polyline
+		(pts
+			(xy 269.24 135.89) (xy 271.64 134.99) (xy 271.64 136.79) (xy 269.24 135.89)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "cdc95f91-69bd-5025-b496-551800da359a")
+	)
+	(text "+5V, +3.3V"
+		(exclude_from_sim no)
+		(at 256 113 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 180 40 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "034a2897-9936-537d-8121-3b8d3650fc32")
+	)
+	(polyline
+		(pts
+			(xy 21.59 58.42) (xy 21.59 194.31) (xy 142.24 194.31) (xy 142.24 190.5)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b4f92782-f9ea-5285-a5c6-f1a9ec4dc359")
+	)
+	(polyline
+		(pts
+			(xy 142.24 190.5) (xy 143.14 192.9) (xy 141.34 192.9) (xy 142.24 190.5)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "bd8848d4-5797-5b9a-8852-908e02d308c5")
+	)
+	(text "+3.3V, +5V"
+		(exclude_from_sim no)
+		(at 23 66 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 180 40 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "9698a348-e8de-516d-912b-cee7a2d2d347")
+	)
+	(polyline
+		(pts
+			(xy 21.59 92.71) (xy 25.4 92.71)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c99022b0-83d1-5774-9262-597af3d5e700")
+	)
+	(polyline
+		(pts
+			(xy 25.4 92.71) (xy 23 93.61) (xy 23 91.81) (xy 25.4 92.71)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "e78935ab-c7dd-5b0b-b55f-5c3a95d42f81")
+	)
+	(polyline
+		(pts
+			(xy 21.59 135.89) (xy 25.4 135.89)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f0422180-32c3-5605-877d-d8a1170ff8e5")
+	)
+	(polyline
+		(pts
+			(xy 25.4 135.89) (xy 23 136.79) (xy 23 134.99) (xy 25.4 135.89)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "6026e341-63c7-5cf8-8bb0-cb23a6e9a264")
+	)
+	(polyline
+		(pts
+			(xy 21.59 179.07) (xy 25.4 179.07)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "86bd390d-b9ac-5628-8fb6-441e4592e1ab")
+	)
+	(polyline
+		(pts
+			(xy 25.4 179.07) (xy 23 179.97) (xy 23 178.17) (xy 25.4 179.07)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 180 40 0 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "c56d88f0-fb7b-51ad-835c-3b8a965c006b")
+	)
+	(polyline
+		(pts
+			(xy 83.82 92.71) (xy 111.76 92.71)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ec3740d4-367d-5018-849a-26cb694ffa7a")
+	)
+	(polyline
+		(pts
+			(xy 111.76 92.71) (xy 109.36 93.61) (xy 109.36 91.81) (xy 111.76 92.71)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "c67f74cd-7c87-5994-b641-e93a89fd80f4")
+	)
+	(text "ENC1-ENC4"
+		(exclude_from_sim no)
+		(at 86 88.5 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 60 160 1)
+			)
+			(justify left top)
+		)
+		(uuid "250fcaa3-1ef6-581b-873a-159ff161a463")
+	)
+	(polyline
+		(pts
+			(xy 83.82 135.89) (xy 111.76 135.89)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "f95fb2d8-08a6-544b-8f39-e0a38ac07b3b")
+	)
+	(polyline
+		(pts
+			(xy 111.76 135.89) (xy 109.36 136.79) (xy 109.36 134.99) (xy 111.76 135.89)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "9dc8c2c0-ecd4-5fd2-b2a8-1d8d334db7e9")
+	)
+	(polyline
+		(pts
+			(xy 83.82 135.89) (xy 86.22 134.99) (xy 86.22 136.79) (xy 83.82 135.89)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "054abc4f-0b0a-560b-98f0-fc0aa0d81b6d")
+	)
+	(text "I2C, GPIO"
+		(exclude_from_sim no)
+		(at 86 131.7 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 60 160 1)
+			)
+			(justify left top)
+		)
+		(uuid "9bbc45fe-e66d-58c6-8388-04f790c478b1")
+	)
+	(polyline
+		(pts
+			(xy 182.88 87.63) (xy 210.82 87.63)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4660130c-23f8-565b-b2f4-dc1fae70fc32")
+	)
+	(polyline
+		(pts
+			(xy 210.82 87.63) (xy 208.42 88.53) (xy 208.42 86.73) (xy 210.82 87.63)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "9e7bf50c-5c07-5c5e-b665-3e32053b266f")
+	)
+	(text "IN1, IN2 (PWM)"
+		(exclude_from_sim no)
+		(at 184.5 83.4 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 60 160 1)
+			)
+			(justify left top)
+		)
+		(uuid "7ded0c58-0939-59d5-ac23-e0d11155bce9")
+	)
+	(polyline
+		(pts
+			(xy 210.82 99.06) (xy 182.88 99.06)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "7e206db6-53f1-583e-9ef5-4127afc76d13")
+	)
+	(polyline
+		(pts
+			(xy 182.88 99.06) (xy 185.28 98.16) (xy 185.28 99.96) (xy 182.88 99.06)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "1829e15c-15e0-5fd9-8bf4-29940d97660f")
+	)
+	(text "IPROPI (current)"
+		(exclude_from_sim no)
+		(at 186 100.5 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 60 160 1)
+			)
+			(justify left top)
+		)
+		(uuid "df057fa6-fc18-5586-9855-96fb904893f1")
+	)
+	(polyline
+		(pts
+			(xy 182.88 130.81) (xy 210.82 130.81)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "31193067-c65d-50d4-a279-441905c290bb")
+	)
+	(polyline
+		(pts
+			(xy 210.82 130.81) (xy 208.42 131.71) (xy 208.42 129.91) (xy 210.82 130.81)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "2c630975-6f70-56a4-8640-9f3e946ae8b4")
+	)
+	(text "PWM, power on"
+		(exclude_from_sim no)
+		(at 184.5 126.6 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 60 160 1)
+			)
+			(justify left top)
+		)
+		(uuid "cd56ff73-ecc6-5220-915d-394b985a45b8")
+	)
+	(polyline
+		(pts
+			(xy 210.82 142.24) (xy 182.88 142.24)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "67a050b8-ca0f-5989-8945-d549909c0fa9")
+	)
+	(polyline
+		(pts
+			(xy 182.88 142.24) (xy 185.28 141.34) (xy 185.28 143.14) (xy 182.88 142.24)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "742126b7-a139-5cd6-89aa-c6f924bb1da1")
+	)
+	(text "Servo current"
+		(exclude_from_sim no)
+		(at 186 143.7 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 60 160 1)
+			)
+			(justify left top)
+		)
+		(uuid "c447f456-cf4b-56ee-bc4a-b1e93c8accd5")
+	)
+	(polyline
+		(pts
+			(xy 119.38 149.86) (xy 119.38 157.48) (xy 54.61 157.48) (xy 54.61 167.64)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ab7a70ce-ccf0-5131-8e81-10ca65ff03c4")
+	)
+	(polyline
+		(pts
+			(xy 54.61 167.64) (xy 53.71 165.24) (xy 55.51 165.24) (xy 54.61 167.64)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "7b7cece9-a6b5-51f5-9cc2-199b82e9aac8")
+	)
+	(polyline
+		(pts
+			(xy 119.38 149.86) (xy 120.28 152.26) (xy 118.48 152.26) (xy 119.38 149.86)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "24371012-1b79-5327-98e4-cc1309b98a91")
+	)
+	(text "UART, I2C, CAN, trigger, echo"
+		(exclude_from_sim no)
+		(at 64 153.3 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 60 160 1)
+			)
+			(justify left top)
+		)
+		(uuid "90bd77fc-045a-514d-9a3d-4c53f683d702")
+	)
+	(polyline
+		(pts
+			(xy 147.32 149.86) (xy 147.32 167.64)
+		)
+		(stroke
+			(width 0.35)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "4e93fd69-e133-5923-9be8-a6a96a044638")
+	)
+	(polyline
+		(pts
+			(xy 147.32 167.64) (xy 146.42 165.24) (xy 148.22 165.24) (xy 147.32 167.64)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "909c084d-dd3a-5a8a-a4e2-71d69c371ba9")
+	)
+	(polyline
+		(pts
+			(xy 147.32 149.86) (xy 148.22 152.26) (xy 146.42 152.26) (xy 147.32 149.86)
+		)
+		(stroke
+			(width 0.1)
+			(type solid)
+			(color 0 60 160 1)
+		)
+		(fill
+			(type outline)
+		)
+		(uuid "b11a1813-76ec-5bc2-bd57-adcdf3a7ea27")
+	)
+	(text "USART1, 6 GPIO"
+		(exclude_from_sim no)
+		(at 149 155.5 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+				(color 0 60 160 1)
+			)
+			(justify left top)
+		)
+		(uuid "80c40a58-1d3e-5620-97a5-ebc970582d63")
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

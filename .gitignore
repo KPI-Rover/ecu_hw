@@ -1,13 +1,20 @@
-chassis_controller-backups/
+# KiCad local files
 *.lck
-*-backups/
 *.bak
-*_old
+*-bak
+*-backups/
+*.kicad_prl
+fp-info-cache
+.history/
 *.rpt
 *.log
-*.itb
-*.s-backups
-*.kicad_pcb-bak
-*.kicad_sch-bak
 
+# Build results
+build/
+production/
+bringup/*/build/
 
+# Generated STM32CubeMX project, its pin file is docs/mcu_pinout.ioc
+bringup/ecu21_cubemx/
+
+__pycache__/
