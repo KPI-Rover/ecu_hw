@@ -20,8 +20,8 @@ Not built or tested yet.
 - RESET and BOOT buttons near the USB-C connector. PB2 (BOOT1) is connected to GND.
 - Expansion socket J28 with six free microcontroller pins, 3.3 V and 5 V.
 - Two GND loops for oscilloscope probes.
-- 0 Ω links for the first power-up: only R47 before the 3.3 V regulator and the new R96 after it. R46, R48,
-  R49 and R51 are removed.
+- 0 Ω links for the first power-up: only R47 before the 3.3 V regulator and the new R96 after it. The
+  factory solders them; remove both before the first power-up. R46, R48, R49 and R51 are removed.
 - The 5 V output J3 is JST PH instead of a screw terminal, with a 2 A resettable fuse.
 - All SMD parts are on the bottom side, except the LEDs at the board edge, the DIP
   switch and the buttons.

@@ -4,7 +4,12 @@ For board version 2.1. Not tested on a real board yet.
 
 ## First power-up
 
-Solder everything except the 0 Ω links R47 and R96. Without them the microcontroller has no power.
+The factory solders the 0 Ω links R47 and R96. **Remove both before the first power-up**: then the 3.3 V
+regulator U2 and the microcontroller have no power until you have checked the voltage before them.
+
+R47 and R96 are 0805 parts on the bottom side, next to U2. Remove them, clean the pads and check that no
+solder joins them. Keep the links, you need them in steps 3 and 4. Solder all parts on the top side: the
+5 V converter needs its output capacitors C47 and C48.
 
 You need a power supply with a current limit and a multimeter. Set 8 V and a limit of 0.2 A. Do not
 connect motors, servos or USB. Switch the power off before you solder a link.
@@ -15,8 +20,8 @@ connect motors, servos or USB. Switch the power off before you solder a link.
 2. Switch on and measure +5 V at connector J3. The supply may reach the current limit for a moment while
    the capacitors charge. If it stays in the limit for more than a second, or +5 V is not 5.0–5.3 V, stop
    and find the fault.
-3. Solder R47. Measure 3.3 V at the output of U2, for example on its tab. It must be 3.2–3.4 V.
-4. Solder R96. The microcontroller now has power. Measure +3.3 V at connector J4.
+3. Solder R47 back. Measure 3.3 V at the output of U2, for example on its tab. It must be 3.2–3.4 V.
+4. Solder R96 back. The microcontroller now has power. Measure +3.3 V at connector J4.
 5. Connect ST-Link to J26, or USB, and load the test firmware from [bringup](../bringup).
 
 ## Loading firmware over USB

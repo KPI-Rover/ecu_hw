@@ -232,8 +232,8 @@ The controller must have a RESET button and a BOOT button.
 It must be possible to power the 5 V regulator, the 3.3 V regulator and the microcontroller one after
 another.
 
-Implementation: 0 Ω links `R47` (input of the 3.3 V regulator) and `R96` (output of the 3.3 V regulator). The order
-is in [first_power_up.md](first_power_up.md).
+Implementation: 0 Ω links `R47` (input of the 3.3 V regulator) and `R96` (output of the 3.3 V regulator). The
+factory solders them; remove both before the first power-up. The order is in [first_power_up.md](first_power_up.md).
 
 #### REQ.28 Ground loops
 
