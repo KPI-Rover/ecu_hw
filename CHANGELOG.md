@@ -44,6 +44,11 @@ Not built or tested yet.
 - The tracks of status LEDs 1 and 2 no longer run next to the switching node of the 5 V converter.
 - The resistors of the status LEDs are 470 Ω instead of 360 Ω, so the current stays below 5 mA.
 
+## 2.0.1 — 2026-12-28
+
+The last state of board 2.0, with the servo power fix that is missing from the tag `v2.0`. The board still has
+the U2 fault described under 2.1, so do not order new boards from it.
+
 ## 2.0 — 2026-04-06
 
 First version on the STM32F407VGT6. The tag `v2.0` and the Gerber files in it do not contain the servo
